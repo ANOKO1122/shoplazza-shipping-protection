@@ -1,0 +1,40 @@
+# Shipping Protection 安装
+
+本仓库保存店匠购物车脚本、结账扩展和安装工具。按以下步骤为一个已适配的店铺安装。
+
+## 1. 准备环境
+
+需要 Node.js 20 或更新版本、Docker 和店匠商品、主题、结账扩展的读写权限。安装工具默认从运行中的 `support-system-support-bridge-1` 容器读取店铺凭据；也可通过进程环境变量 `SHOPLAZZA_ACCESS_TOKEN` 注入。不要把令牌写进仓库、命令参数或日志。
+
+```sh
+npm ci
+npm test
+```
+
+## 2. 建立店铺配置
+
+在 `stores/` 建立 `<店铺简称>.json`。可参考现有配置的字段结构，但必须换成目标店铺的真实 `store`、`shopId`、已发布的 `themeId`、顾客访问域名 `hostnames`、独立的 `storageNamespace` 和购物车脚本文件名 `asset`。确认主题购物车、侧边抽屉和结账页已适配；不能只根据主题名称套用 `themeFamily`。
+
+新店配置先设置 `products: []`、`tiers: []`、`productId: ""`、`extensionId: ""`、`retiredProducts: []`、`enabled: false`。按目标店铺确认 `conflictingProductIds`；若原有同类组件仍在购物车或结账页运行，先关闭它。配置文件包含店铺和商品 ID，仓库推送到 GitHub 时应保持私有。
+
+## 3. 创建商品并发布组件
+
+在本仓库根目录运行，将 `your-store` 换成配置文件名，不带 `.json`：
+
+```sh
+STORE=your-store
+node scripts/provision.mjs "$STORE"
+node scripts/install.mjs "$STORE" preflight
+node scripts/install.mjs "$STORE" push
+node scripts/install.mjs "$STORE" install
+node scripts/verify-install.mjs "$STORE"
+```
+
+`provision` 创建或复用两件保障商品并写回配置。`preflight` 核对店铺、币种、线上主题和价格规格。`push` 上传结账扩展版本供检查；`install` 上架保障商品、安装购物车脚本并发布结账扩展。安装时会检查主题文件是否被并发修改，并在 `.backups/<店铺简称>/` 保存主题备份。再次运行同一版本的 `install` 会复用现有商品与扩展版本。
+
+## 4. 完成后台配置
+
+1. 在折扣活动中排除两件 Shipping Protection 商品。特别检查按件数计算的活动；添加排除项时核对原有排除名单，避免覆盖。用相同普通商品分别测试保障开、关两种购物车，确认折扣和凑件提示不因保障商品变化。
+2. 在智能推荐、相关商品、热销商品及第三方推荐规则中排除两件保障商品。检查首页、商品页、购物车和手机端。
+3. 在售后系统注册该店铺的保障服务及两件商品 ID，并配置订单同步、审核和通知。此安装包只负责购物车与结账组件，不会自动完成售后系统接入。
+4. 用桌面与手机分别检查加购、侧边抽屉、完整购物车和结账页；确认保障商品自动加入、取消后保持关闭、费用正确、脚本公开地址可加载。再运行一次 `node scripts/verify-install.mjs "$STORE"`。

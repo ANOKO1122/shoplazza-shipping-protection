@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "shoplazza-extension-ui": "1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "shoplazza-cli": "2.2.5"
+  },
+  "main": "index.js",
+  "name": "shipping-protection",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build:cart": "esbuild storefront/index.js --bundle --format=iife --target=es2020 --outfile=dist/amao04-cart-protection.js"
+  },
+  "version": "1.0.0"
+}

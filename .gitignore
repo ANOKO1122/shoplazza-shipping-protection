@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.history/
+.build/
+.backups/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+theme-backup/
+verification/
+.DS_Store
