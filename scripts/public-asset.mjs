@@ -1,5 +1,17 @@
 import {scriptFingerprint} from './script-fingerprint.mjs';
 
+export function ensureCartAssetRemoteUrl(created,expectedSource,read,update){
+ let file=read();
+ if(file?.content!==expectedSource)throw Error('Cart asset changed concurrently; inspect before retrying');
+ if(created&&!file.remote_url){
+  update(expectedSource);
+  file=read();
+  if(file?.content!==expectedSource)throw Error('Cart asset changed concurrently; inspect before retrying');
+ }
+ if(typeof file.remote_url!=='string'||!file.remote_url.trim())throw Error('Cart asset remote_url is missing; inspect before publishing');
+ return file.remote_url;
+}
+
 export async function verifyPublicCartAsset(store,asset,expectedSource,fetcher=fetch,sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
  if(!/^[a-z0-9-]+\.myshoplaza\.com$/.test(store)||!/^[a-z0-9-]+\.js$/.test(asset))throw Error('Invalid public cart asset identity');
  const pageUrl=`https://${store}/cart?preview_theme_id=1`;

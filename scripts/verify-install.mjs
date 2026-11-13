@@ -1,6 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
 import {patchLayout} from './theme-patch.mjs';
-import {patchShippingSubtotal} from './shipping-subtotal.mjs';
+import {patchShippingSubtotal,patchCompiledShippingTemplate,configuredShippingTemplateAssets} from './shipping-subtotal.mjs';
 import {platform,app} from './platform.mjs';
 import {scriptFingerprint} from './script-fingerprint.mjs';
 import {verifyPublicCartAsset} from './public-asset.mjs';
@@ -10,12 +10,20 @@ const layout=api(['themes','file','get','--params',JSON.stringify({theme_id:cfg.
 assert.equal(patchLayout(layout,cfg,cfg.enabled),layout,'Theme patch is not idempotent');
 const shipping=api(['themes','file','get','--params',JSON.stringify({theme_id:cfg.themeId,type:'snippets',location:'cart_free_shipping.liquid'})]).theme_file.content;
 assert.equal(patchShippingSubtotal(shipping,cfg),shipping,'Free shipping subtotal patch missing');
+for(const asset of configuredShippingTemplateAssets(cfg)){
+ const content=api(['themes','file','get','--params',JSON.stringify({theme_id:cfg.themeId,type:'assets',location:asset.location})]).theme_file.content;
+ assert.equal(patchCompiledShippingTemplate(content,cfg,asset.sha256),content,'Compiled shipping template patch missing: '+asset.location);
+}
 assert.equal((layout.match(/<!-- shipping-protection:script:start -->/g)||[]).length,cfg.enabled?1:0);
 assert.equal((layout.match(/<!-- shipping-protection:product:start -->/g)||[]).length,1);
 if(cfg.enabled){
- const asset=api(['themes','file','get','--params',JSON.stringify({theme_id:cfg.themeId,type:'assets',location:cfg.asset})]).theme_file.content;
+ const themeFile=api(['themes','file','get','--params',JSON.stringify({theme_id:cfg.themeId,type:'assets',location:cfg.asset})]).theme_file;
+ assert(themeFile.remote_url,'Cart asset remote_url missing');
+ const asset=themeFile.content;
  assert.equal(scriptFingerprint(asset),scriptFingerprint(fs.readFileSync(path.join(app,'.build',name,cfg.asset),'utf8')),'Live cart asset differs from verified build');
- await verifyPublicCartAsset(cfg.store,cfg.asset,asset);
+ const publicUrl=await verifyPublicCartAsset(cfg.store,cfg.asset,asset);
+ const remoteUrl=new URL(themeFile.remote_url,'https://'+cfg.store);
+ assert.equal(new URL(publicUrl).origin+new URL(publicUrl).pathname,remoteUrl.origin+remoteUrl.pathname,'Public cart script differs from asset remote_url');
 }
 const versions=api(['checkout','versions','--extension-id',cfg.extensionId]).data.extensions;
 const live=versions.find(v=>v.publish_status==='published');assert(live);assert.equal(live.version,cfg.version);

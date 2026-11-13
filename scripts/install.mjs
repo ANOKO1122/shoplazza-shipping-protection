@@ -4,9 +4,9 @@ import {createHash} from 'node:crypto';
 import {build} from 'esbuild';
 import {platform,app} from './platform.mjs';
 import {planRelease} from './release.mjs';
-import {patchShippingSubtotal} from './shipping-subtotal.mjs';
+import {patchShippingSubtotal,patchCompiledShippingTemplate,configuredShippingTemplateAssets} from './shipping-subtotal.mjs';
 import {patchLayout} from './theme-patch.mjs';
-import {verifyPublicCartAsset} from './public-asset.mjs';
+import {ensureCartAssetRemoteUrl,verifyPublicCartAsset} from './public-asset.mjs';
 import {lowTierCents,highTierCents} from '../catalog.mjs';
 const [name,action='preflight',option]=process.argv.slice(2);
 if(!/^[a-z0-9-]+$/.test(name||'')||!['preflight','build','push','install','disable'].includes(action)||(option&&!(action==='install'&&option==='--no-backup')))throw Error('Usage: install.mjs STORE preflight|build|push|install|disable [--no-backup]');
@@ -44,13 +44,15 @@ async function preflight(){
  }
  console.log(JSON.stringify({preflight:name,shopId:shop.id,themeId:live.id,currency:shop.currency}));
 }
-function getLayout(){return api(['themes','file','get','--params',JSON.stringify({theme_id:config.themeId,type:'layout',location:'theme.liquid'})]).theme_file.content;}
-function put(type,location,content){
- const tree=api(['themes','file','tree','--params',JSON.stringify({theme_id:config.themeId})]);
- const exists=JSON.stringify(tree).includes('\"'+location+'\"');
+function readFile(type,location){return api(['themes','file','get','--params',JSON.stringify({theme_id:config.themeId,type,location})]).theme_file;}
+function get(type,location){return readFile(type,location).content;}
+function getLayout(){return get('layout','theme.liquid');}
+function put(type,location,content,forceUpdate=false){
+ const tree=forceUpdate?null:api(['themes','file','tree','--params',JSON.stringify({theme_id:config.themeId})]);
+ const exists=forceUpdate||JSON.stringify(tree).includes('\"'+location+'\"');
  const payload=path.join(stage,'.theme-file-payload.json');
  fs.writeFileSync(payload,JSON.stringify({doc:{type,location,content}}));
- try{return api(['themes','file',exists?'update':'create','--params',JSON.stringify({theme_id:config.themeId}),'--data','@'+payload]);}
+ try{return {created:!exists,result:api(['themes','file',exists?'update':'create','--params',JSON.stringify({theme_id:config.themeId}),'--data','@'+payload])};}
  finally{fs.rmSync(payload,{force:true});}
 }
 if(action==='preflight')await preflight();
@@ -79,29 +81,46 @@ async function ensureRelease(enabled){
 if(action==='push'){await preflight();await ensureRelease(true);}
 if(action==='install'||action==='disable'){
  await preflight();
+ const templateOriginals=configuredShippingTemplateAssets(config).map(asset=>{
+  const original=get('assets',asset.location);
+  patchCompiledShippingTemplate(original,config,asset.sha256);
+  return {...asset,original};
+ });
  const enabled=action==='install';
  await ensureRelease(enabled);
  const original=getLayout(),updated=patchLayout(original,config,enabled);
- const shippingOriginal=api(['themes','file','get','--params',JSON.stringify({theme_id:config.themeId,type:'snippets',location:'cart_free_shipping.liquid'})]).theme_file.content;
+ const shippingOriginal=get('snippets','cart_free_shipping.liquid');
  const shippingUpdated=patchShippingSubtotal(shippingOriginal,config);
  let backup;
  if(option!=='--no-backup'){
   backup=path.join(app,'.backups',name,Date.now().toString());fs.mkdirSync(backup,{recursive:true});
   fs.writeFileSync(path.join(backup,'cart_free_shipping.liquid'),shippingOriginal);
   fs.writeFileSync(path.join(backup,'theme.liquid'),original);fs.writeFileSync(path.join(backup,'manifest.json'),JSON.stringify(config,null,2));
+  for(const asset of templateOriginals)fs.writeFileSync(path.join(backup,asset.location),asset.original);
  }
  // Register the asset before exposing its Liquid URL in the published layout.
  if(getLayout()!==original)throw Error('Theme changed concurrently; retry after review');
  const assetContent=fs.readFileSync(path.join(stage,config.asset),'utf8');
- put('assets',config.asset,assetContent);
- if(getLayout()!==original)throw Error('Theme changed concurrently; retry after review');
- if(updated!==original)put('layout','theme.liquid',updated);
- if(getLayout()!==updated)throw Error('Theme verification failed');
+ const uploaded=put('assets',config.asset,assetContent);
+ ensureCartAssetRemoteUrl(uploaded.created,assetContent,()=>readFile('assets',config.asset),content=>put('assets',config.asset,content,true));
  if(shippingUpdated!==shippingOriginal){
-  const fresh=api(['themes','file','get','--params',JSON.stringify({theme_id:config.themeId,type:'snippets',location:'cart_free_shipping.liquid'})]).theme_file.content;
+  const fresh=get('snippets','cart_free_shipping.liquid');
   if(fresh!==shippingOriginal)throw Error('Free shipping snippet changed concurrently');
   put('snippets','cart_free_shipping.liquid',shippingUpdated);
  }
+ for(const asset of templateOriginals){
+  const fresh=get('assets',asset.location),updatedTemplate=patchCompiledShippingTemplate(fresh,config,asset.sha256);
+  if(updatedTemplate!==fresh)put('assets',asset.location,updatedTemplate);
+  if(get('assets',asset.location)!==updatedTemplate)throw Error('Compiled shipping template verification failed: '+asset.location);
+ }
+ if(get('snippets','cart_free_shipping.liquid')!==shippingUpdated)throw Error('Free shipping snippet verification failed');
+ for(const asset of templateOriginals){
+  const live=get('assets',asset.location);
+  if(patchCompiledShippingTemplate(live,config,asset.sha256)!==live)throw Error('Compiled shipping template patch missing: '+asset.location);
+ }
+ if(getLayout()!==original)throw Error('Theme changed concurrently; retry after review');
+ if(updated!==original)put('layout','theme.liquid',updated);
+ if(getLayout()!==updated)throw Error('Theme verification failed');
  if(enabled){
   for(const p of config.products)api(['products','update','--params',JSON.stringify({product_id:p.id}),'--data',JSON.stringify({product:{published:true}})]);
   api(['checkout','deploy','--extension-id',config.extensionId,'--version',config.version]);
