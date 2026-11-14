@@ -8,6 +8,7 @@ import {patchShippingSubtotal,patchCompiledShippingTemplate,configuredShippingTe
 import {patchLayout} from './theme-patch.mjs';
 import {ensureCartAssetRemoteUrl,verifyPublicCartAsset} from './public-asset.mjs';
 import {lowTierCents,highTierCents} from '../catalog.mjs';
+import {inspectConfiguredProtectionSkus} from './sku-policy.mjs';
 const [name,action='preflight',option]=process.argv.slice(2);
 if(!/^[a-z0-9-]+$/.test(name||'')||!['preflight','build','push','install','disable'].includes(action)||(option&&!(action==='install'&&option==='--no-backup')))throw Error('Usage: install.mjs STORE preflight|build|push|install|disable [--no-backup]');
 const file=path.join(app,'stores',name+'.json'),config=JSON.parse(fs.readFileSync(file));
@@ -81,6 +82,10 @@ async function ensureRelease(enabled){
 if(action==='push'){await preflight();await ensureRelease(true);}
 if(action==='install'||action==='disable'){
  await preflight();
+ if(action==='install'){
+  const inspection=inspectConfiguredProtectionSkus(config,id=>api(['products','get','--params',JSON.stringify({product_id:id})]).product);
+  if(!inspection.ok)throw Error('Protection SKUs are not unified; run verify-skus.mjs '+name+' before installing');
+ }
  const templateOriginals=configuredShippingTemplateAssets(config).map(asset=>{
   const original=get('assets',asset.location);
   patchCompiledShippingTemplate(original,config,asset.sha256);

@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {lowTierCents} from '../catalog.mjs';
 import {app,platform,storeToken} from './platform.mjs';
+import {PROTECTION_SKU,isMinimumProtectionSku} from './sku-policy.mjs';
 
 const [name,action='check']=process.argv.slice(2);
 if(!/^[a-z0-9-]+$/.test(name||'')||!['check','--apply'].includes(action))throw Error('Usage: reprice-minimum.mjs STORE [--apply]');
@@ -39,7 +40,7 @@ async function updateVariant(fields){
 }
 let after=before;
 if(action==='--apply'){
- if(!['2.00','1.98'].includes(current.option1)||!/-200$|-198$/.test(current.sku||''))throw Error('Unexpected minimum variant option or SKU');
+ if(!['2.00','1.98'].includes(current.option1)||!isMinimumProtectionSku(current.sku))throw Error('Unexpected minimum variant option or SKU');
  if(Math.round(Number(current.price)*100)===200){
   // The variant API rejects 1.98 as an option until the parent option list contains it.
   await updateVariant({});
@@ -74,15 +75,16 @@ if(action==='--apply'){
   after=updated;
  }
  const renamed=after.variants.find(v=>v.id===tier.variantId);
- if(/-200$/.test(renamed.sku||'')){
-  await updateVariant({sku:renamed.sku.replace(/-200$/,'-198')});
+ if(renamed.sku!==PROTECTION_SKU){
+  await updateVariant({sku:PROTECTION_SKU});
   after=get();verify(after,198);
  }
 }
 const variant=verify(after,action==='--apply'?198:Math.round(Number(current.price)*100));
 if(Math.round(Number(variant.price)*100)===198){
  assert.equal(variant.option1,'1.98');
- assert.match(variant.sku,/-198$/);
+ if(action==='--apply')assert.equal(variant.sku,PROTECTION_SKU);
+ else assert(isMinimumProtectionSku(variant.sku));
  assert(after.options?.[0]?.values?.includes('1.98'));
  assert(!after.options?.[0]?.values?.includes('2.00'));
 }

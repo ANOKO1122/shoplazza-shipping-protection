@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import {platform,app} from './platform.mjs';
 import {lowTierCents,highTierCents} from '../catalog.mjs';
 import {branding} from '../branding.mjs';
+import {protectionVariantRows} from './sku-policy.mjs';
 const name=process.argv[2];if(!/^[a-z0-9-]+$/.test(name||''))throw Error('Usage: provision.mjs store');
 const file=path.join(app,'stores',name+'.json'),config=JSON.parse(fs.readFileSync(file));
 const save=()=>fs.writeFileSync(file,JSON.stringify(config,null,2)+'\n');
@@ -18,8 +19,8 @@ for(const band of ['low','high']){
   product=matches.find(p=>p.handle===handle);
   if(product&&product.spu!==spu)throw Error('Existing handle has a different SPU; refusing to adopt');
   if(!product){
-   const values=cents.map(c=>(c/100).toFixed(2));
-   const payload={product:{title:'Shipping Protection',handle,spu,published:false,requires_shipping:false,taxable:false,inventory_tracking:false,has_only_default_variant:false,need_variant_image:false,description:branding.productDescription,images:[{src:'https://img.staticdj.com/d2c6c9543ba82ec28012e69511862c75.png',alt:'Shipping protection parcel and shield'}],options:[{name:'Protection fee',values}],variants:values.map((price,i)=>({position:i+1,option1:price,price:Number(price),sku:spu+'-'+cents[i]})),unique_token:crypto.createHash('sha256').update(config.store+':shipping-protection:'+band+':v1').digest('hex').slice(0,32)}};
+   const variants=protectionVariantRows(cents);
+   const payload={product:{title:'Shipping Protection',handle,spu,published:false,requires_shipping:false,taxable:false,inventory_tracking:false,has_only_default_variant:false,need_variant_image:false,description:branding.productDescription,images:[{src:'https://img.staticdj.com/d2c6c9543ba82ec28012e69511862c75.png',alt:'Shipping protection parcel and shield'}],options:[{name:'Protection fee',values:variants.map(v=>v.option1)}],variants,unique_token:crypto.createHash('sha256').update(config.store+':shipping-protection:'+band+':v1').digest('hex').slice(0,32)}};
    product=platform(config.store,['products','create','--data',JSON.stringify(payload)]).product;
   }
   saved={id:product.id,handle:product.handle,spu,band};config.products.push(saved);save();
