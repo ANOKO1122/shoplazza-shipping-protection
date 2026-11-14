@@ -19,7 +19,7 @@ for(const band of ['low','high']){
   product=matches.find(p=>p.handle===handle);
   if(product&&product.spu!==spu)throw Error('Existing handle has a different SPU; refusing to adopt');
   if(!product){
-   const variants=protectionVariantRows(cents);
+   const variants=protectionVariantRows(cents,band);
    const payload={product:{title:'Shipping Protection',handle,spu,published:false,requires_shipping:false,taxable:false,inventory_tracking:false,has_only_default_variant:false,need_variant_image:false,description:branding.productDescription,images:[{src:'https://img.staticdj.com/d2c6c9543ba82ec28012e69511862c75.png',alt:'Shipping protection parcel and shield'}],options:[{name:'Protection fee',values:variants.map(v=>v.option1)}],variants,unique_token:crypto.createHash('sha256').update(config.store+':shipping-protection:'+band+':v1').digest('hex').slice(0,32)}};
    product=platform(config.store,['products','create','--data',JSON.stringify(payload)]).product;
   }

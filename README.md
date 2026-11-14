@@ -24,6 +24,13 @@ npm test
 ```sh
 STORE=your-store
 node scripts/provision.mjs "$STORE"
+```
+
+`provision` 创建或复用两件保障商品并写回配置。低价商品的 300 个变体统一使用 SKU `SHIPPING-PROTECTION`；高价商品的 300 个变体统一使用 SKU `SHIPPING-PROTECTION-HIGH`。如果复用了已有商品，此时先在店匠后台将两件商品各自的 SKU 按此规则统一，包含原本为空的档位；只改 SKU，保留价格、规格和变体 ID。按商品与变体编辑，不要把 SKU 当作唯一定位条件。
+
+确认 SKU 后继续：
+
+```sh
 node scripts/verify-skus.mjs "$STORE"
 node scripts/install.mjs "$STORE" preflight
 node scripts/install.mjs "$STORE" push
@@ -31,7 +38,7 @@ node scripts/install.mjs "$STORE" install
 node scripts/verify-install.mjs "$STORE"
 ```
 
-`provision` 创建或复用两件保障商品并写回配置。新建商品的全部价格档位使用同一个 SKU `SHIPPING-PROTECTION`。如果复用了已有商品，先在店匠后台将两件商品合计 600 个变体的 SKU 全部改为 `SHIPPING-PROTECTION`，包含原本为空的档位；只改 SKU，保留价格、规格和变体 ID。按商品与变体编辑，不要把 SKU 当作唯一定位条件。`verify-skus` 只读核对两件商品各 300 个档位，未全部统一时会报错；安装程序也会在发布前拦截 SKU 未统一的商品。
+`verify-skus` 只读核对两件商品各 300 个档位，任一档位不符合对应商品的 SKU 时会报错；安装程序也会在发布前拦截。
 
 `preflight` 核对店铺、币种、线上主题和价格规格。`push` 上传结账扩展版本供检查；`install` 上架保障商品、安装购物车脚本并发布结账扩展。安装时会检查主题文件是否被并发修改，并在 `.backups/<店铺简称>/` 保存主题备份。再次运行同一版本的 `install` 会复用现有商品与扩展版本。
 

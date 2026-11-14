@@ -84,7 +84,7 @@ if(action==='install'||action==='disable'){
  await preflight();
  if(action==='install'){
   const inspection=inspectConfiguredProtectionSkus(config,id=>api(['products','get','--params',JSON.stringify({product_id:id})]).product);
-  if(!inspection.ok)throw Error('Protection SKUs are not unified; run verify-skus.mjs '+name+' before installing');
+  if(!inspection.ok)throw Error('Protection SKUs do not match their price bands; run verify-skus.mjs '+name+' before installing');
  }
  const templateOriginals=configuredShippingTemplateAssets(config).map(asset=>{
   const original=get('assets',asset.location);
