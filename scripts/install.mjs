@@ -60,7 +60,7 @@ if(action==='preflight')await preflight();
 if(action==='build')await makeBuild();
 async function ensureRelease(enabled){
  await makeBuild(enabled);
- const sources=['extensions/amao04-protection/src/index.js','extensions/amao04-protection/src/config.js','extensions/amao04-protection/src/protection.mjs','storefront/cart.mjs','storefront/service-details.mjs','branding.mjs','catalog.mjs','package.json'];
+ const sources=['extensions/amao04-protection/src/index.js','extensions/amao04-protection/src/config.js','extensions/amao04-protection/src/protection.mjs','storefront/cart.mjs','storefront/service-details.mjs','storefront/learn-more.mjs','storefront/learn-more-styles.mjs','branding.mjs','catalog.mjs','package.json'];
  const signature=createHash('sha256').update(sources.map(f=>fs.readFileSync(path.join(stage,f),'utf8')).join('\n')).digest('hex');
  const receiptFile=path.join(stage,'release.json');
  const previous=fs.existsSync(receiptFile)?JSON.parse(fs.readFileSync(receiptFile)):null;

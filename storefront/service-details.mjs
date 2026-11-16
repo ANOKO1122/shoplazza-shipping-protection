@@ -1,4 +1,5 @@
-// Shared presentation only: this module never changes cart contents or prices.
+// Existing policy copy is shared; Learn more enables through the widget checkbox.
+import {mountLearnMore} from './learn-more.mjs';
 export const serviceDetails = Object.freeze({
   title: 'Shipping Protection',
   introduction: 'Shipping Protection helps with these shipping and delivery issues. With sufficient evidence and an approved request, you may receive a full or partial refund for affected items:',
@@ -84,22 +85,7 @@ export function attachInfoPopover(button, panel) {
   return () => { close(); for (const [target, event, handler] of listeners) target.removeEventListener(event, handler); document.removeEventListener('scroll', scroll, true); closeButton?.removeEventListener('click', closeClick); };
 }
 
-const infoIcon = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 6.5v1.5"/></svg>';
-export const infoButtonMarkup = `<button data-sp-info type="button" aria-label="About Shipping Protection" aria-expanded="false" aria-haspopup="dialog" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:28px;height:28px;min-width:28px;padding:0;border:0;border-radius:5px;background:transparent;color:#536579;cursor:pointer;line-height:1">${infoIcon}</button>`;
-let nextId = 0;
+export const infoButtonMarkup = `<button data-sp-info type="button" aria-label="Learn more about Shipping Protection" aria-expanded="false" aria-haspopup="dialog" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-height:32px;padding:4px 2px;margin-left:auto;border:0;border-radius:4px;background:transparent;color:#355e7e;cursor:pointer;font:12px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;text-decoration:underline;text-underline-offset:3px;white-space:nowrap">Learn more</button>`;
 export function mountServiceDetails(root, basis) {
-  const button = root.querySelector('[data-sp-info]');
-  if (!button) return () => {};
-  const id = 'sp-service-details-' + (++nextId);
-  const rules = serviceWindowRules(basis);
-  const panel = root.ownerDocument.createElement('div');
-  panel.id = id; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-labelledby', id + '-title');
-  panel.style.cssText = 'position:fixed;inset:auto;margin:0;padding:18px;border:0;border-radius:12px;background:#fff;color:#203348;box-shadow:0 10px 40px rgba(22,44,66,.2);font:13px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left;overflow:auto;z-index:2147483646;box-sizing:border-box;overscroll-behavior:contain';
-  panel.innerHTML = `<div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><strong id="${id}-title" style="font-size:16px">${serviceDetails.title}</strong><button data-sp-info-close type="button" aria-label="Close service details" style="width:32px;height:32px;display:grid;place-items:center;background:transparent;border:0;border-radius:4px;color:#536579;cursor:pointer;padding:0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><p style="margin:12px 0">${serviceDetails.introduction}</p><ul style="list-style:none;margin:0;padding:0">${serviceDetails.issues.map(issue => `<li style="padding:10px 0;border-top:1px solid #e3e9ef"><strong>${issue.title}</strong><span style="display:block;color:#526477">${issue.description}</span>${rules[issue.key] ? `<span data-sp-service-window style="display:block;color:#284d6e;font-size:12px;margin-top:6px">${rules[issue.key]}</span>` : ''}</li>`).join('')}</ul><p style="margin:12px 0;font-size:12px;color:#526477">${serviceDetails.completionNote}</p><p style="margin:12px 0 0;font-size:12px;color:#526477">${serviceDetails.footer}</p>`;
-  button.setAttribute('aria-controls', id);
-  root.append(panel);
-  // Older browsers without the top layer must escape the cart's scroll container.
-  if (typeof panel.showPopover !== 'function') root.ownerDocument.body.append(panel);
-  const detach = attachInfoPopover(button, panel);
-  return () => { detach(); panel.remove(); };
+  return mountLearnMore(root, serviceDetails, serviceWindowRules(basis));
 }

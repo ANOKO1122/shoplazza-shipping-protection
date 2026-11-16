@@ -4,13 +4,15 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
+    "playwright-core": "1.58.2",
     "shoplazza-cli": "2.2.5"
   },
   "main": "index.js",
   "name": "shipping-protection",
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "build:cart": "esbuild storefront/index.js --bundle --format=iife --target=es2020 --outfile=dist/amao04-cart-protection.js"
+    "build:cart": "esbuild storefront/index.js --bundle --format=iife --target=es2020 --outfile=dist/amao04-cart-protection.js",
+    "test:browser": "node test/browser/learn-more.mjs"
   },
   "version": "1.0.0"
 }

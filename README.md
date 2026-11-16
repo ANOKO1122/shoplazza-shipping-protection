@@ -48,3 +48,9 @@ node scripts/verify-install.mjs "$STORE"
 2. 在智能推荐、相关商品、热销商品及第三方推荐规则中排除两件保障商品。检查首页、商品页、购物车和手机端。
 3. 在售后系统注册该店铺的保障服务及两件商品 ID，并配置订单同步、审核和通知。此安装包只负责购物车与结账组件，不会自动完成售后系统接入。
 4. 用桌面与手机分别检查加购、侧边抽屉、完整购物车和结账页；确认保障商品自动加入、取消后保持关闭、费用正确、脚本公开地址可加载。再运行一次 `node scripts/verify-install.mjs "$STORE"`。
+
+## Learn more 弹窗回归
+
+`npm run test:browser` 使用 Playwright Chromium 验证桌面和手机弹窗，包括价格、焦点、背景关闭、启用及保持选择。首次运行可用 `npx playwright-core install chromium` 安装浏览器；也可通过 `CHROMIUM_PATH` 指向已有 Chromium 可执行文件。测试默认拦截横幅图片请求，离线也能运行；设置 `PROTECTION_HERO_PATH` 可在截图中使用实际横幅。
+
+弹窗的 FAQ、隐私政策及图片由客户站点 `https://us-seel.com` 提供。发布组件前先确认 `/protection/help`、`/protection/privacy` 和 `/assets/protection-parcel-hero.webp` 均可公开访问。新增弹窗通过现有复选框事件启用保障，其他关闭操作均保留当前选择。仅运行目标店铺的安装命令即可进行单店发布。
