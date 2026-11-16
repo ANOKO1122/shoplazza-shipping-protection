@@ -6023,7 +6023,7 @@
   "themeFamily": "hero",
   "storageNamespace": "amao04-protection",
   "extensionId": "f388c171-a30d-4014-8af4-0145da1d6489",
-  "version": "1.14",
+  "version": "1.15",
   "asset": "amao04-cart-protection.js",
   "products": [
     {
@@ -6047,5 +6047,6 @@
       "spu": "SHIPPING-PROTECTION-MID",
       "band": "mid"
     }
-  ]
+  ],
+  "assetVersion": "223d748fbe0ad562"
 }
