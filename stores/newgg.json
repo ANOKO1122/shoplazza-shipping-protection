@@ -1,0 +1,3039 @@
+{
+  "store": "newgg.myshoplaza.com",
+  "enabled": true,
+  "hostnames": [
+    "newgg.myshoplaza.com",
+    "www.suniquee.com",
+    "suniquee.com"
+  ],
+  "conflictingProductIds": [
+    "267f59df-2532-43cc-9d68-480e612223bb"
+  ],
+  "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+  "tiers": [
+    {
+      "variantId": "21d36230-4f35-4456-92aa-a522459401fa",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 198
+    },
+    {
+      "variantId": "7a12f3dc-34a9-4609-84c4-f7202d4c83f2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 201
+    },
+    {
+      "variantId": "a957e521-1d05-4508-a63b-13c33ce9667b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 202
+    },
+    {
+      "variantId": "848cdc51-aa20-45ca-9390-6689658301f9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 203
+    },
+    {
+      "variantId": "2b7c89f4-bd27-4b02-ba35-01d040fb07d6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 204
+    },
+    {
+      "variantId": "e5eaf8c1-dab0-41cd-a938-32ba448fb487",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 205
+    },
+    {
+      "variantId": "596e6494-bdd1-48c0-9f39-13ff6f1eccbb",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 206
+    },
+    {
+      "variantId": "ffc0b5b8-26b4-490d-9575-0a6da3b8edae",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 207
+    },
+    {
+      "variantId": "3e2e214f-8462-4b8f-89d9-eb0f317c60fc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 208
+    },
+    {
+      "variantId": "c0334675-448a-4705-b64f-d2846ffc3b31",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 209
+    },
+    {
+      "variantId": "348b716f-1cd4-45bd-ad70-304929ad8ed8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 210
+    },
+    {
+      "variantId": "ea41bf2c-3034-4aae-88b4-7e96db5dc2c9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 211
+    },
+    {
+      "variantId": "e5483495-1f99-4618-bea9-291dcfd1ae87",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 212
+    },
+    {
+      "variantId": "65f0ba7d-0b09-4652-b35b-3613834fbef5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 213
+    },
+    {
+      "variantId": "ba58c5c5-d65e-413c-b906-6ccda4aba133",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 214
+    },
+    {
+      "variantId": "412703ad-eeb2-4a96-9efe-8a426f25d001",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 215
+    },
+    {
+      "variantId": "828575f2-113d-4170-ad3a-aa1801bf0905",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 216
+    },
+    {
+      "variantId": "506d297e-1ef4-4daa-b848-d4d811eb5782",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 217
+    },
+    {
+      "variantId": "e8d2c224-6242-41cb-b9e2-e65ea7ede6d0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 218
+    },
+    {
+      "variantId": "f4398406-e09b-4043-a914-ead522340321",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 219
+    },
+    {
+      "variantId": "e9152214-4cfd-4af9-9b5e-017155e7ce12",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 220
+    },
+    {
+      "variantId": "0e16b782-58ba-4945-acfb-fedd9030c537",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 221
+    },
+    {
+      "variantId": "f25864fe-452e-4b13-88e2-26ec20d1dcfd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 222
+    },
+    {
+      "variantId": "4d857061-a02b-4d70-8306-22e237f05d90",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 223
+    },
+    {
+      "variantId": "c740c615-211b-47e0-9854-5a66b0aa4ed8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 224
+    },
+    {
+      "variantId": "6e069455-601e-4fb7-a1cf-ab63c4bfe693",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 225
+    },
+    {
+      "variantId": "9959a73f-c24f-4d9c-928f-553b4f4fffc2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 226
+    },
+    {
+      "variantId": "20eaabc8-e456-406d-88f2-f1cf246eb8f2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 227
+    },
+    {
+      "variantId": "7bc78e2c-4839-42c8-bdd8-da2e034934b1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 228
+    },
+    {
+      "variantId": "52915bcc-3e60-43ac-a946-b38ecee138ff",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 229
+    },
+    {
+      "variantId": "2107b355-eaf3-486a-b82c-ab7f9a231ce5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 230
+    },
+    {
+      "variantId": "9dfb3b35-165b-4aa2-a92f-8561370aa24d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 231
+    },
+    {
+      "variantId": "1159417f-a953-4ff7-ad2f-20f21be72af4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 232
+    },
+    {
+      "variantId": "1794bcb2-6abc-442e-a5f7-0020e1e65ba3",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 233
+    },
+    {
+      "variantId": "4fe41e0e-5310-4f7e-a5ab-c016d334ff87",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 234
+    },
+    {
+      "variantId": "96b244ae-e32a-410a-b8ab-d380a7b563d4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 235
+    },
+    {
+      "variantId": "731ef9aa-4d5e-41a1-bdcb-b13baf99fadc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 236
+    },
+    {
+      "variantId": "ab7020c2-4293-41c7-b274-2d0bcc3760e7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 237
+    },
+    {
+      "variantId": "242941eb-6363-48eb-bfec-aaadb9011fe1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 238
+    },
+    {
+      "variantId": "492c6b26-5eb5-449a-a07c-f80afa664efd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 239
+    },
+    {
+      "variantId": "a0931c02-564f-4286-b2ff-ac5a91449b8b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 240
+    },
+    {
+      "variantId": "6ca4951e-23df-419c-8c24-fe36a08ee1ac",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 241
+    },
+    {
+      "variantId": "df78be81-74c9-4be7-b6f7-0f435522d981",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 242
+    },
+    {
+      "variantId": "d486598d-8065-4686-8c00-1e283ff69c5b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 243
+    },
+    {
+      "variantId": "8b090653-d8cb-4b44-ba15-af57bcd097b8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 244
+    },
+    {
+      "variantId": "74df3090-fa10-4dc3-8356-3e3fc5333f10",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 245
+    },
+    {
+      "variantId": "0edb3bbb-6879-4e6f-bfe1-aa51049f96f4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 246
+    },
+    {
+      "variantId": "ff5ce93c-fc14-47cf-8714-14bbc13f655f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 247
+    },
+    {
+      "variantId": "ab76d549-1cd0-4856-bc03-4aa4916cf5bf",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 248
+    },
+    {
+      "variantId": "bf36b77a-3e59-487f-b2c0-64ab1503f5f8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 249
+    },
+    {
+      "variantId": "daef0d20-1dfe-4d53-8f16-1e49390d5f67",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 250
+    },
+    {
+      "variantId": "caef58a1-7fc5-46f0-b7ac-f4e683d8b333",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 251
+    },
+    {
+      "variantId": "96c3ae50-47ac-4eca-94dd-aef220aaf28e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 252
+    },
+    {
+      "variantId": "bba23faa-5bfb-4467-87aa-f5d475b9d3c2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 253
+    },
+    {
+      "variantId": "4d5ef62e-c759-4ae5-821e-a2e26158aad4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 254
+    },
+    {
+      "variantId": "19429516-6d22-43f8-9d73-2984b48e714f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 255
+    },
+    {
+      "variantId": "9371ca8e-c58f-4815-933e-33308dd8737c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 256
+    },
+    {
+      "variantId": "490a36b9-3d56-4974-abfb-60cbd61e47c0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 257
+    },
+    {
+      "variantId": "4c3b5ed0-5a4e-47a3-bb86-4a497588118e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 258
+    },
+    {
+      "variantId": "012b5d3e-66f3-4a49-9128-6bddcb33a6b2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 259
+    },
+    {
+      "variantId": "e29051b2-34c2-4261-a257-ccaa5620d6df",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 260
+    },
+    {
+      "variantId": "438d1bcf-69a4-4ebf-bbcc-9e907b672091",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 261
+    },
+    {
+      "variantId": "4b09c23f-1b32-4c51-87f3-9d708aaf2ae6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 262
+    },
+    {
+      "variantId": "60959bae-c0b4-4d01-94bf-24a4f4877932",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 263
+    },
+    {
+      "variantId": "11b31d1f-fbc8-4ee5-beeb-1d4103aa432c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 264
+    },
+    {
+      "variantId": "f460ad60-e452-4a63-89c8-424f3a113ad4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 265
+    },
+    {
+      "variantId": "4184a26e-832e-42df-9290-4d4e08b6fbd2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 266
+    },
+    {
+      "variantId": "8f43b727-a98a-4851-8d82-3683585b3c59",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 267
+    },
+    {
+      "variantId": "e63da8e9-bc66-4d6b-9acd-1626dcaf02f6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 268
+    },
+    {
+      "variantId": "bb853e10-177c-4488-9706-ce05a8aaa1b5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 269
+    },
+    {
+      "variantId": "a832face-3d46-4efa-b174-4dc19fbb2c04",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 270
+    },
+    {
+      "variantId": "960d6c91-5479-462c-96ef-0ed52418eaf2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 271
+    },
+    {
+      "variantId": "6aef9a4b-46f9-4a9b-85b9-bc7339311f56",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 272
+    },
+    {
+      "variantId": "d09d5f4c-1f1f-4de7-963b-c832b44016d6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 273
+    },
+    {
+      "variantId": "16042566-5ab7-4132-8e34-d97f2eb08a26",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 274
+    },
+    {
+      "variantId": "6108ed1d-064d-452b-9ae6-78453c43d211",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 275
+    },
+    {
+      "variantId": "4d4db272-1a0e-491b-acf9-b2475f44af19",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 276
+    },
+    {
+      "variantId": "387aff40-2e59-48f6-b317-c7d42a69fcd1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 277
+    },
+    {
+      "variantId": "eca2eba0-2c4c-409e-813a-a9d2fa8fa76b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 278
+    },
+    {
+      "variantId": "aab548d5-3294-4be8-bb7c-4f1d39471186",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 279
+    },
+    {
+      "variantId": "992e3a3a-f103-42e6-bb6f-08d7bec01dfd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 280
+    },
+    {
+      "variantId": "3822a11d-a6e5-43b3-93f9-21217bd694b5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 281
+    },
+    {
+      "variantId": "935b616f-a4a1-4c7a-b7e2-4cdfe0b2047d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 282
+    },
+    {
+      "variantId": "bec9f0d7-3e45-4bab-b38c-a4010d3df0a9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 283
+    },
+    {
+      "variantId": "3a8999f4-d2a9-46d9-90c0-a306eb758e4f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 284
+    },
+    {
+      "variantId": "d2f29ad5-1f14-4c31-b465-e8e55f2fbb56",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 285
+    },
+    {
+      "variantId": "6e644fce-8973-473e-b6e7-d1275d226bc7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 286
+    },
+    {
+      "variantId": "4e836c15-96e9-43e9-8185-56a65f51152a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 287
+    },
+    {
+      "variantId": "5eee4a84-4111-484d-9752-b11d97b9d849",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 288
+    },
+    {
+      "variantId": "ea275fd8-563f-4021-94b5-b8668f6e8fac",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 289
+    },
+    {
+      "variantId": "595e3869-852b-4217-8e48-697bbabce789",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 290
+    },
+    {
+      "variantId": "6e371267-87f4-469b-9493-de25cc4a93f6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 291
+    },
+    {
+      "variantId": "19130474-6669-47a4-9712-9fef6bf442bb",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 292
+    },
+    {
+      "variantId": "840acaa3-7080-458a-9fd2-a1d2b1a7c359",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 293
+    },
+    {
+      "variantId": "d1fd6cc1-4d79-4975-a6b5-041f1b226078",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 294
+    },
+    {
+      "variantId": "a4a4e11c-06dc-4257-bb70-00618a259b0b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 295
+    },
+    {
+      "variantId": "27c02fc8-a577-4925-9733-57c44334ac9a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 296
+    },
+    {
+      "variantId": "51ad878a-ea6f-4b78-ae54-e75b93a066b7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 297
+    },
+    {
+      "variantId": "4c5ae60f-798c-4dbe-92ce-74d391c84301",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 298
+    },
+    {
+      "variantId": "3d3e7245-9f1f-4c50-8ca6-268719f1d344",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 299
+    },
+    {
+      "variantId": "49b855c5-c574-4d4d-a9e7-974425b61df4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 300
+    },
+    {
+      "variantId": "ae3a7f23-0716-4d88-975f-f8dc03c072f3",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 301
+    },
+    {
+      "variantId": "09b99408-2b83-464f-b09e-d14f863d8056",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 302
+    },
+    {
+      "variantId": "73f5dbb0-be01-421a-a0fe-9579ec25c563",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 303
+    },
+    {
+      "variantId": "14b85d69-4ad4-484b-b9ed-b5ff15710497",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 304
+    },
+    {
+      "variantId": "191a1c70-ef16-4df2-b983-009d2aaa5598",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 305
+    },
+    {
+      "variantId": "a68c4bda-3dbf-488a-972a-67f01309a8aa",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 306
+    },
+    {
+      "variantId": "e5a91829-f7c1-492f-abed-273e82f648e6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 307
+    },
+    {
+      "variantId": "63d2a1e7-c421-4bda-949d-493e678b75d9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 308
+    },
+    {
+      "variantId": "007ec2f6-aeef-4532-88b2-46e22addacd2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 309
+    },
+    {
+      "variantId": "05a8aa22-0e29-4164-8bbf-fb3f2ddfa8cd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 310
+    },
+    {
+      "variantId": "06b3730a-b2cf-4f6b-abe8-16017ddaeeee",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 311
+    },
+    {
+      "variantId": "68c15f5f-94d3-492f-9a59-a64f0958c24a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 312
+    },
+    {
+      "variantId": "de1af116-3d1f-4e21-96dc-2c05dfc9fc82",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 313
+    },
+    {
+      "variantId": "bedd7982-1018-401d-8da1-a49f313398e8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 314
+    },
+    {
+      "variantId": "b7686112-3cd9-4b82-9b2c-fad8e09cf12c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 315
+    },
+    {
+      "variantId": "3b7050bb-b2e8-4885-a7ef-9a4ea8885169",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 316
+    },
+    {
+      "variantId": "566418a1-a236-4bf2-9038-cb91b511277c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 317
+    },
+    {
+      "variantId": "df6764c6-c2d8-4f73-809f-5c2d171180c4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 318
+    },
+    {
+      "variantId": "75c509ae-fe7f-486c-b875-72341abdb804",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 319
+    },
+    {
+      "variantId": "431ebb06-e1f6-416a-a903-b9f2fe00127d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 320
+    },
+    {
+      "variantId": "b3790a39-f841-40ba-a37f-53c5f21bfe7e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 321
+    },
+    {
+      "variantId": "3747c376-3306-40d6-89e3-d6a102e0103c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 322
+    },
+    {
+      "variantId": "044d0e1b-fd9c-47e2-a4a1-b2416aab63e9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 323
+    },
+    {
+      "variantId": "1329d74a-3a49-4969-95a5-754599fccf1e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 324
+    },
+    {
+      "variantId": "74239afd-7315-4d94-a6c9-ee94f1956879",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 325
+    },
+    {
+      "variantId": "64659bac-0de1-4fe4-ac5a-647b8c0540a0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 326
+    },
+    {
+      "variantId": "eff5b114-2a3e-4e57-b689-c8aa2d0f867e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 327
+    },
+    {
+      "variantId": "93eb3346-2a0c-40c0-b535-201128226b77",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 328
+    },
+    {
+      "variantId": "fd78b986-cac7-463b-b9ff-0976c108358e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 329
+    },
+    {
+      "variantId": "f4a8db43-e60d-4b80-9ccc-ef0c52223e18",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 330
+    },
+    {
+      "variantId": "465a010e-7c47-4665-b41c-9546a72f237b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 331
+    },
+    {
+      "variantId": "7882ff60-7c79-4b00-accf-a840bd27368f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 332
+    },
+    {
+      "variantId": "24f0e82f-03ce-4d84-b874-2f71262b7133",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 333
+    },
+    {
+      "variantId": "d07d03fd-ba79-4d99-8038-09bffc8ec977",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 334
+    },
+    {
+      "variantId": "1f6888e7-be82-4cbb-9003-689b97b9cb5f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 335
+    },
+    {
+      "variantId": "72ad701d-70d0-4cf2-90b3-9dbf0214a8c9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 336
+    },
+    {
+      "variantId": "a6f1bc59-4345-47ea-86ea-83c15d95d9f5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 337
+    },
+    {
+      "variantId": "39b7e94a-faca-4cf7-9210-80bd3b9426b1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 338
+    },
+    {
+      "variantId": "07b10543-5e9b-44b8-b9e5-25cdb19a0a22",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 339
+    },
+    {
+      "variantId": "28409671-65e2-4579-b658-35221615db5c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 340
+    },
+    {
+      "variantId": "20863460-a397-4bee-86b2-eba5731ed663",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 341
+    },
+    {
+      "variantId": "7e5590b4-c7a7-40bc-b33d-5fd7645745c9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 342
+    },
+    {
+      "variantId": "8cddc13c-b493-4ae0-84c9-7ebf85f487f6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 343
+    },
+    {
+      "variantId": "6d3ac182-8e88-4192-a797-75b764d81077",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 344
+    },
+    {
+      "variantId": "ed90fe16-2e4a-4a6f-8377-a1708ccd484f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 345
+    },
+    {
+      "variantId": "e9bdc6ca-4018-4aec-9a10-928fa962ed84",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 346
+    },
+    {
+      "variantId": "a7755e80-d684-4b75-b2fe-8acb13bfd974",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 347
+    },
+    {
+      "variantId": "69b3184a-dc16-4ada-9839-88bfc6cdcdcb",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 348
+    },
+    {
+      "variantId": "68a1e1de-9500-47bd-9c6e-d275aff620f9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 349
+    },
+    {
+      "variantId": "4297cead-a0cc-4e35-aff1-f6a78bd175aa",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 350
+    },
+    {
+      "variantId": "59776f94-c09c-443c-aae6-5876cb92eafc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 351
+    },
+    {
+      "variantId": "fe1a8ced-0643-47a3-abd0-3d625e196242",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 352
+    },
+    {
+      "variantId": "4812f59a-3936-4e91-b0a7-3d8c698bd908",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 353
+    },
+    {
+      "variantId": "4debf7c4-cd50-49bf-9804-ddb96e0f872d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 354
+    },
+    {
+      "variantId": "1fa8c938-7a6e-498e-91b8-d3d599032ba3",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 355
+    },
+    {
+      "variantId": "84075fdc-5fde-446d-b852-b3a9b2b8c66e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 356
+    },
+    {
+      "variantId": "6be52178-be10-4b17-98e2-2653cc6ef122",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 357
+    },
+    {
+      "variantId": "6376056a-1837-4114-b50b-c22664a6936f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 358
+    },
+    {
+      "variantId": "6020ddf9-8540-403d-a7cd-92db20854d51",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 359
+    },
+    {
+      "variantId": "c70838f4-1dea-47c4-8e38-c05cc4e8a638",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 360
+    },
+    {
+      "variantId": "f0b9a230-d381-46d2-9f22-cec5ab8ea257",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 361
+    },
+    {
+      "variantId": "fce2f2cb-a5e8-4ba4-8cab-2b9cadcf37f0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 362
+    },
+    {
+      "variantId": "6ebe5f5f-9694-443f-9974-634b6d88a819",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 363
+    },
+    {
+      "variantId": "b57cc91c-4d39-40ee-b2a4-1f28906df789",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 364
+    },
+    {
+      "variantId": "a6c5107e-9cc0-41e7-9dc6-629e89b4e10b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 365
+    },
+    {
+      "variantId": "b99d6deb-ff6d-4363-a396-406015a46621",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 366
+    },
+    {
+      "variantId": "fb9a18ce-09e3-4616-b50a-87825d73775f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 367
+    },
+    {
+      "variantId": "d8b6d87a-8071-407b-9c41-68b2d61599fd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 368
+    },
+    {
+      "variantId": "9853487d-8234-4c2c-9170-2ddf7ae16035",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 369
+    },
+    {
+      "variantId": "3b7bf809-84db-4c3e-ab5d-9663a5633aed",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 370
+    },
+    {
+      "variantId": "7ede6c40-cd7b-418d-b93b-23f932fb2c3a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 371
+    },
+    {
+      "variantId": "942c0c1b-e49a-46b9-95a6-0b8efbd16db0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 372
+    },
+    {
+      "variantId": "c529b064-d767-409d-a1a1-857e5dc0bfcd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 373
+    },
+    {
+      "variantId": "85d336d6-edcb-409a-8072-a8c706f62128",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 374
+    },
+    {
+      "variantId": "cdac52a2-7986-4081-8c9e-b6b7a5de5fb1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 375
+    },
+    {
+      "variantId": "0618de50-7703-41f6-8e42-ae0c69df8520",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 376
+    },
+    {
+      "variantId": "b0247dbd-fad3-46b6-9df0-f80427821e0e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 377
+    },
+    {
+      "variantId": "64c3daa9-51cc-4501-8e2c-03b5daba38bd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 378
+    },
+    {
+      "variantId": "4b31514b-1d3a-4b8e-8417-f1a62c1405cc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 379
+    },
+    {
+      "variantId": "5f642cb1-5ee2-4625-a0e8-5527aecebbac",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 380
+    },
+    {
+      "variantId": "d6f4f4d5-c6a0-4706-935f-9a0785dc2ba5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 381
+    },
+    {
+      "variantId": "65b6f162-2563-4451-ac8d-44b8f432f5e5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 382
+    },
+    {
+      "variantId": "35bd6a1b-dea1-47ad-b73a-56d977a61647",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 383
+    },
+    {
+      "variantId": "c231e4fb-3127-46eb-a29f-8bb9d5323010",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 384
+    },
+    {
+      "variantId": "2fc437cb-7433-408e-8e85-fe6391589f61",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 385
+    },
+    {
+      "variantId": "9642c258-4603-4fbb-a69c-b33b7a6cea81",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 386
+    },
+    {
+      "variantId": "9ad2b509-e552-4642-81bb-64e8b8736124",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 387
+    },
+    {
+      "variantId": "2f0e8187-0382-49b7-9076-3ef92e84620a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 388
+    },
+    {
+      "variantId": "a1b00f93-d043-4d9f-b148-37ad6e57f658",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 389
+    },
+    {
+      "variantId": "88dac006-e6b2-426d-8d8d-5d4321eaa4a9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 390
+    },
+    {
+      "variantId": "49c89b4f-52e7-4bac-81bb-e8a3d5b051c9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 391
+    },
+    {
+      "variantId": "b5f53b0a-ff22-43cf-ab57-4a256c144f18",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 392
+    },
+    {
+      "variantId": "c8baf87b-30bb-47d7-912c-05010bf054bf",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 393
+    },
+    {
+      "variantId": "55143db4-48b0-460b-9d54-d2d9bdd75745",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 394
+    },
+    {
+      "variantId": "33c7cac2-6552-4347-80ba-8c2e42acaf53",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 395
+    },
+    {
+      "variantId": "31c4b615-340b-4ae9-9042-32ccc458f74e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 396
+    },
+    {
+      "variantId": "83036874-6ac9-4683-8498-c5668277bb13",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 397
+    },
+    {
+      "variantId": "31f09120-496d-4249-b0d3-aec52243e76b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 398
+    },
+    {
+      "variantId": "2f592147-db37-432e-83c5-c74cc7bda2a1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 399
+    },
+    {
+      "variantId": "d7f252f7-2674-407c-aa9b-46f35a4169c8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 400
+    },
+    {
+      "variantId": "1fc791fa-a95e-45f1-a3f2-0c1359adba7d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 401
+    },
+    {
+      "variantId": "fc3905e2-7943-4eb4-a4d4-4cbf850b170e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 402
+    },
+    {
+      "variantId": "b83ab873-d8bd-4f1a-b5e0-e1e14eab3544",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 403
+    },
+    {
+      "variantId": "9b27be10-4c68-4c8e-9b6c-bbfada70f9b1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 404
+    },
+    {
+      "variantId": "79820722-97f3-435b-a7c0-7525f40a56af",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 405
+    },
+    {
+      "variantId": "36e2681b-36fa-448e-a737-ff04c471a642",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 406
+    },
+    {
+      "variantId": "43812951-19ec-48f2-a3a0-99ad3d85bed7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 407
+    },
+    {
+      "variantId": "7ab96e9a-4396-460f-a6d3-73bd11ee5589",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 408
+    },
+    {
+      "variantId": "4e4073dc-f329-4f54-bf39-b1b367705a34",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 409
+    },
+    {
+      "variantId": "dfccfd21-b8af-42bc-b494-b8e41c94e0e7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 410
+    },
+    {
+      "variantId": "90fc7474-3e5b-430b-b1b9-461e3793de5f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 411
+    },
+    {
+      "variantId": "11b64ef7-1ce8-41bf-b438-74c32b9e2f88",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 412
+    },
+    {
+      "variantId": "bf8246e6-a573-43f6-8d6f-d33dd3c859ec",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 413
+    },
+    {
+      "variantId": "40f746d4-c2f3-4a95-93ad-9ebd8c41d3b1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 414
+    },
+    {
+      "variantId": "f14f5f4a-d0e8-47ea-a508-984722fa746c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 415
+    },
+    {
+      "variantId": "a1d8c6b8-6430-41f5-8465-49893f35f3ed",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 416
+    },
+    {
+      "variantId": "9b848ebe-5950-4605-90ce-302b7e33681c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 417
+    },
+    {
+      "variantId": "1f424ec5-e801-45dc-a9f8-cd50c42d9104",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 418
+    },
+    {
+      "variantId": "668f5fc7-45a2-4d39-92f5-c3b35a05a691",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 419
+    },
+    {
+      "variantId": "3c89fe1f-f330-433f-a628-634f9614b763",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 420
+    },
+    {
+      "variantId": "fbb3c39d-d101-41a3-af0f-96ffc468cf1e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 421
+    },
+    {
+      "variantId": "2c5d2653-f767-4b6b-a0d0-798c5717a4ea",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 422
+    },
+    {
+      "variantId": "829c5b0d-5b50-4a77-bb23-30bddf10ed45",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 423
+    },
+    {
+      "variantId": "e4b54bd3-e74d-4051-a998-f826cf2e95f5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 424
+    },
+    {
+      "variantId": "0c7bad48-13ca-47f9-b241-526da205804a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 425
+    },
+    {
+      "variantId": "cff53ebe-fe94-4975-947b-64e94eca9fcb",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 426
+    },
+    {
+      "variantId": "4bfddddc-c03d-484d-acee-199176322fc1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 427
+    },
+    {
+      "variantId": "ba39cd64-fee5-41f3-9625-eac3e692dea2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 428
+    },
+    {
+      "variantId": "3113b640-dab0-432f-b1f5-62f12f3580d4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 429
+    },
+    {
+      "variantId": "e6591c00-e3ef-4809-b609-38b8011587df",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 430
+    },
+    {
+      "variantId": "9be642a7-b52d-4987-a16f-9b4e1d33805d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 431
+    },
+    {
+      "variantId": "b1cee62b-b741-44da-b6fe-45800462c145",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 432
+    },
+    {
+      "variantId": "58e8e9f3-c636-4f81-9cbf-e896da947ac0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 433
+    },
+    {
+      "variantId": "4caffe07-18a8-40c1-a3fa-4de419187226",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 434
+    },
+    {
+      "variantId": "36a29cf6-4636-4196-a7a2-e35937988742",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 435
+    },
+    {
+      "variantId": "0995c1cc-1338-4e6f-adc1-c5c6bcb1b60e",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 436
+    },
+    {
+      "variantId": "8fb38e99-58b8-45a6-b624-f40f31d32151",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 437
+    },
+    {
+      "variantId": "962c66c8-c870-410f-9ca8-0596391bb759",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 438
+    },
+    {
+      "variantId": "82be7a40-e0d1-4d3b-8893-871ee526f6a5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 439
+    },
+    {
+      "variantId": "3e223c3f-e144-4d7c-838c-937dedb61bac",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 440
+    },
+    {
+      "variantId": "ade86522-b1b6-417b-9fb4-d1a1a2479898",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 441
+    },
+    {
+      "variantId": "0c939a50-3066-46e9-b1dc-4304a8be6248",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 442
+    },
+    {
+      "variantId": "ab74f3eb-fc26-460a-bb49-6f6bdf856aa1",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 443
+    },
+    {
+      "variantId": "eab2baaf-d7b8-4040-bebe-46edd57dabed",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 444
+    },
+    {
+      "variantId": "e53204f6-1557-40ea-bc98-5bbf888b1741",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 445
+    },
+    {
+      "variantId": "712baf38-518f-4d42-9cdc-73cb664551c5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 446
+    },
+    {
+      "variantId": "70107340-7355-4c13-b750-2e89ceeb6037",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 447
+    },
+    {
+      "variantId": "41795645-6300-465b-b5f6-7adcab6ca7a6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 448
+    },
+    {
+      "variantId": "c7994950-da20-4cc4-ba16-0490183b40fd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 449
+    },
+    {
+      "variantId": "e643ee3e-3019-4b33-abae-8a6985cbccbc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 450
+    },
+    {
+      "variantId": "1150b795-29d3-43b2-8079-5f6e95671d5b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 451
+    },
+    {
+      "variantId": "77d3098e-7b9f-426e-914d-5baf4d4f9341",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 452
+    },
+    {
+      "variantId": "2f86e73d-2771-4542-984c-9510eb16ef93",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 453
+    },
+    {
+      "variantId": "01cd8320-6560-49a9-b789-e471216b14ff",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 454
+    },
+    {
+      "variantId": "c3f3bcdc-9310-4a65-992e-28f65057a8bf",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 455
+    },
+    {
+      "variantId": "10a12d98-b4bb-4461-a66f-ef8f593131fd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 456
+    },
+    {
+      "variantId": "690f54e9-124e-4681-b84b-5415870d4e41",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 457
+    },
+    {
+      "variantId": "d02b422f-ca45-4172-b43a-4bf882d5c7a7",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 458
+    },
+    {
+      "variantId": "81ea8cb5-14ff-4ce5-bebb-8b8261cbba1c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 459
+    },
+    {
+      "variantId": "4bad9cb6-8e16-4159-8448-affe491aa6dc",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 460
+    },
+    {
+      "variantId": "49c00dcc-45e0-4e2d-8a5e-316f93dead33",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 461
+    },
+    {
+      "variantId": "dabdef80-a540-49c0-8698-75a80895b0b6",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 462
+    },
+    {
+      "variantId": "6bc465b2-215a-4735-8eaa-89266770cbb4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 463
+    },
+    {
+      "variantId": "986f9405-7bc3-4e45-bea3-c8ecdef2e90d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 464
+    },
+    {
+      "variantId": "242c81ea-c3f5-46a5-8729-af01ff9bdf6d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 465
+    },
+    {
+      "variantId": "2774a39d-a5d1-463a-a8b8-c5160a08289b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 466
+    },
+    {
+      "variantId": "d2dfe50e-5d87-44fd-b9ab-38bc6003e83d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 467
+    },
+    {
+      "variantId": "e54ff2c3-05fb-4497-a489-2298a096919b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 468
+    },
+    {
+      "variantId": "cac3deba-c440-476b-9ed6-60f808d0e1b0",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 469
+    },
+    {
+      "variantId": "8a5d3043-3317-40a8-93e6-756b39f010f3",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 470
+    },
+    {
+      "variantId": "60eaf7f4-069e-48ef-a702-bb256a287468",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 471
+    },
+    {
+      "variantId": "03ae526e-2ee1-4c76-beee-ea86a3c59ec3",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 472
+    },
+    {
+      "variantId": "8716adae-b70a-4271-9828-8095d46fa6e8",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 473
+    },
+    {
+      "variantId": "040aceb5-3a3b-41c8-b60a-480774965efe",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 474
+    },
+    {
+      "variantId": "b95bb3ea-68a6-45e6-a98b-48ece46d30dd",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 475
+    },
+    {
+      "variantId": "6ad74f9d-0b69-4d62-ae8b-a1ff6c72a40b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 476
+    },
+    {
+      "variantId": "1332e59c-db57-4cad-83bf-32240bf3429b",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 477
+    },
+    {
+      "variantId": "06e359ca-5234-43ec-aa15-ac12cf23f86f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 478
+    },
+    {
+      "variantId": "787f410e-9f41-4355-8400-4109d35b7517",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 479
+    },
+    {
+      "variantId": "10cc5591-8ce3-426b-a4f6-874c232d5198",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 480
+    },
+    {
+      "variantId": "d0eeff61-9250-43db-b7c7-1e69e47e8841",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 481
+    },
+    {
+      "variantId": "2fc6b55f-695a-49a6-8245-9af984c4a4f9",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 482
+    },
+    {
+      "variantId": "cc5fa0e8-8fc9-46b6-8184-d27c01c9486a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 483
+    },
+    {
+      "variantId": "2ac44eeb-e088-4a9b-8093-6af8e5a0b523",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 484
+    },
+    {
+      "variantId": "64fa939d-7e91-46cc-baa6-1f10c9fbf92d",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 485
+    },
+    {
+      "variantId": "dc104d46-3043-4079-a21b-a4c928e85a6f",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 486
+    },
+    {
+      "variantId": "6d34f1e9-bbb5-4d6f-b60d-33725281d09a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 487
+    },
+    {
+      "variantId": "4ec90493-3ae7-483e-bab5-041c8d270177",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 488
+    },
+    {
+      "variantId": "cc5029d4-aff2-4496-8070-5c0cb4715224",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 489
+    },
+    {
+      "variantId": "b30a082e-8074-4339-b3a9-77ccc865d2b5",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 490
+    },
+    {
+      "variantId": "cee2b1ad-c2fa-4a15-874a-53899ba29000",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 491
+    },
+    {
+      "variantId": "c1c31de2-9a8c-4ff0-a9f1-05eb639c3168",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 492
+    },
+    {
+      "variantId": "0649444a-7aa0-49ac-a27e-08fbc8debaf2",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 493
+    },
+    {
+      "variantId": "ff7b15d9-82b4-499c-8a5d-5c100638460a",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 494
+    },
+    {
+      "variantId": "9ddfa6bc-3560-4b41-9c53-6ec4d68a93fb",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 495
+    },
+    {
+      "variantId": "10e86200-6882-413f-b0bc-dfbf797aea5c",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 496
+    },
+    {
+      "variantId": "ef0dc255-76df-4ddc-aa1d-9f0510aacb90",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 497
+    },
+    {
+      "variantId": "ff48bfda-23bd-41fc-8410-43802a41fce4",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 498
+    },
+    {
+      "variantId": "dd0d7b25-7c98-4888-9c85-655d379691ab",
+      "productId": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "cents": 499
+    },
+    {
+      "variantId": "b5fbe53d-6e5f-4759-b608-4ecb6d6e7b90",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 500
+    },
+    {
+      "variantId": "c52dfed3-16df-4f2f-9000-45b9dc970237",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 501
+    },
+    {
+      "variantId": "d229bf95-b1f3-4a62-b8dc-072236ab077a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 502
+    },
+    {
+      "variantId": "f388e6ae-124b-43ff-bcfb-2bdb15efde68",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 503
+    },
+    {
+      "variantId": "bb3008d7-81db-483d-a743-3f1018947006",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 504
+    },
+    {
+      "variantId": "d2b83f8b-62d3-49e6-a20c-0df80cdde8b6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 505
+    },
+    {
+      "variantId": "26ad2122-74a6-4856-a962-7f0dd5eff07c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 506
+    },
+    {
+      "variantId": "7643644f-5f85-4b27-a17a-76f6a413dda6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 507
+    },
+    {
+      "variantId": "5a668b8e-3fb9-4faf-a0e7-d2bb9436ab03",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 508
+    },
+    {
+      "variantId": "581e3dc9-735f-4ce6-a737-80fc6a842f78",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 509
+    },
+    {
+      "variantId": "46fc1ca3-9151-457f-8fda-c9f313e1f0a3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 510
+    },
+    {
+      "variantId": "fc3ca4fe-cbcf-48cd-b744-f80ecd650eff",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 511
+    },
+    {
+      "variantId": "a73cd895-2a78-4f2e-8cb5-612288de5067",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 512
+    },
+    {
+      "variantId": "bb3fbda8-1a20-4036-bdbc-086134bbf514",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 513
+    },
+    {
+      "variantId": "70781718-1c84-47a3-9ef5-ccc230e80d48",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 514
+    },
+    {
+      "variantId": "acab2e50-95b0-4f61-9440-558257d02b7d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 515
+    },
+    {
+      "variantId": "ed6ab55f-62e3-4043-a9da-a2e24a0cc9df",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 516
+    },
+    {
+      "variantId": "3ce5b2b3-5a10-4729-ace2-59b97e2dcde1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 517
+    },
+    {
+      "variantId": "46d51ec1-654b-4071-83d4-d7198120496b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 518
+    },
+    {
+      "variantId": "88151383-170e-43fc-92dd-8fc4f07e42e8",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 519
+    },
+    {
+      "variantId": "bc64e549-a4a5-453c-9f05-9a75a8b9db70",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 520
+    },
+    {
+      "variantId": "b408f1f2-3e4b-45fd-8de6-4c8c083b010a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 521
+    },
+    {
+      "variantId": "ab5372c8-645f-4f3d-9562-b6e05cd05763",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 522
+    },
+    {
+      "variantId": "3585b735-fc09-4f5a-a864-5c8d7455163e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 523
+    },
+    {
+      "variantId": "a3ce525d-b92f-4722-95f4-d70c9aa462f4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 524
+    },
+    {
+      "variantId": "5ce50a08-f421-4cf8-9b76-ad7b5e877908",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 525
+    },
+    {
+      "variantId": "4a4d703c-ba92-4a40-80bb-785ad0d9b21c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 526
+    },
+    {
+      "variantId": "65f08dde-5d24-492b-aded-f1d3360f4bd6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 527
+    },
+    {
+      "variantId": "85a8ceb5-3e8b-432d-b0b1-752ba0e56b36",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 528
+    },
+    {
+      "variantId": "3bd4a6a1-68e3-4a7f-ae8f-f22df38b161a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 529
+    },
+    {
+      "variantId": "6e573af2-b77f-4500-b5f2-e5542254ff1b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 530
+    },
+    {
+      "variantId": "4edf900c-07e0-437b-9aa5-04cd0adda06a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 531
+    },
+    {
+      "variantId": "e7e0623e-43f4-4855-992e-94527f587973",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 532
+    },
+    {
+      "variantId": "61abc858-924b-4f37-b115-1e2fafd4d4f9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 533
+    },
+    {
+      "variantId": "16a53b04-3e44-413d-9cd7-b1cf9b6de80e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 534
+    },
+    {
+      "variantId": "39e4364e-fb19-4fc6-913a-0c4009f01f62",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 535
+    },
+    {
+      "variantId": "daad5ca3-7c5c-4b9b-b5f5-397bc388d938",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 536
+    },
+    {
+      "variantId": "1b8cd6c1-4735-42ef-a74f-898345e1be86",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 537
+    },
+    {
+      "variantId": "192e035a-279c-4338-84a1-159a59cd84b4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 538
+    },
+    {
+      "variantId": "2901feda-061d-4996-b986-808cbbbd09f4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 539
+    },
+    {
+      "variantId": "7c846ebd-3c47-49b3-be9d-4cf3abd5c9a0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 540
+    },
+    {
+      "variantId": "cbf2f621-120f-482c-96e1-264ce79ad97d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 541
+    },
+    {
+      "variantId": "06876dc2-be15-45d6-829d-c574e3321849",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 542
+    },
+    {
+      "variantId": "95c5c795-868b-4e09-949e-b588d53b5d45",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 543
+    },
+    {
+      "variantId": "e1b7ab08-5977-463a-a764-099c5e924911",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 544
+    },
+    {
+      "variantId": "f070c437-bcce-4faa-9cc1-d992f72843dd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 545
+    },
+    {
+      "variantId": "8387ca0a-136e-4e63-afbe-fe80164c3e53",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 546
+    },
+    {
+      "variantId": "7c35686d-b6f6-4213-b398-c5bb379dc9eb",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 547
+    },
+    {
+      "variantId": "f6ab7436-7d11-4960-b98c-928bbd614f75",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 548
+    },
+    {
+      "variantId": "19e1a588-55cf-4c7a-9aca-e468fb0a5cb1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 549
+    },
+    {
+      "variantId": "5b14a029-f2f6-47b0-a209-2f3c3dc5d34a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 550
+    },
+    {
+      "variantId": "778f6177-6f53-432b-96ab-c82e8fb77e2f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 551
+    },
+    {
+      "variantId": "752f5d92-f7ec-4c52-984c-9cb3f935f8db",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 552
+    },
+    {
+      "variantId": "dd430618-363a-48c4-8cc8-4fe0867be833",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 553
+    },
+    {
+      "variantId": "5edd0335-7c26-4824-813e-0f34efee9236",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 554
+    },
+    {
+      "variantId": "0362f222-2f83-4abd-8123-d74089ee4aa1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 555
+    },
+    {
+      "variantId": "4fec0b4c-4122-4388-bdeb-2d7431eb52e2",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 556
+    },
+    {
+      "variantId": "66fd7c01-6811-444a-a1ad-c9100f4bb99a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 557
+    },
+    {
+      "variantId": "5e59301a-0a0c-470a-8d36-dfd91a8b92d8",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 558
+    },
+    {
+      "variantId": "13d8fcc3-05d3-4811-bc91-11b3e4d6f11c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 559
+    },
+    {
+      "variantId": "a8ea571e-1015-4228-9e66-81dc18c99833",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 560
+    },
+    {
+      "variantId": "c2a68ce7-4e5a-4a34-8aaf-0bde92cedcfe",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 561
+    },
+    {
+      "variantId": "f26914a2-7ec8-4b29-9f51-11b41cb8561e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 562
+    },
+    {
+      "variantId": "0d2d7302-41f9-47ae-9b4c-16ac7940234f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 563
+    },
+    {
+      "variantId": "6f34a7bc-5a78-4ca8-8a5f-5e1f6ade6a2e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 564
+    },
+    {
+      "variantId": "c1e3a98b-e6d8-4842-aef8-bfe092b2fb51",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 565
+    },
+    {
+      "variantId": "edd138f5-38c7-4129-b43b-03a32037e69a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 566
+    },
+    {
+      "variantId": "534adf8f-8602-4aac-8ee5-575dedf44fe8",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 567
+    },
+    {
+      "variantId": "13ef5de6-6cd0-4469-bf7a-cd0224bd546c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 568
+    },
+    {
+      "variantId": "ee275fb1-c9c8-4dba-908f-63f6400e617d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 569
+    },
+    {
+      "variantId": "fca9e840-fc30-4541-9283-e0324309370f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 570
+    },
+    {
+      "variantId": "f45b456f-2a2d-4918-b8f7-865b1e522034",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 571
+    },
+    {
+      "variantId": "3ec8d161-1b94-4552-863a-a18dabbc7324",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 572
+    },
+    {
+      "variantId": "91ec6a86-7dc6-4b80-9e24-addab7bf594b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 573
+    },
+    {
+      "variantId": "dbd222c6-ecdb-454d-a22a-543e6945271a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 574
+    },
+    {
+      "variantId": "eb6ba7bc-b097-4880-9a32-4f27370a8e0b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 575
+    },
+    {
+      "variantId": "5905bb97-9b47-43fc-9458-e399159ff1d0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 576
+    },
+    {
+      "variantId": "ea94a251-e321-4252-a096-d9393270bd0c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 577
+    },
+    {
+      "variantId": "375d45fd-0b8c-4610-97c7-8a95d937c17c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 578
+    },
+    {
+      "variantId": "beefbdf7-7173-4ffb-abad-5bcf0810c340",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 579
+    },
+    {
+      "variantId": "047f5896-bec3-4b43-b14d-a6eee32dffcc",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 580
+    },
+    {
+      "variantId": "edf3c0e9-b8c6-43d8-a45a-992087c4a047",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 581
+    },
+    {
+      "variantId": "0b9bc6a0-f3bc-4813-99f7-feda9d508bc3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 582
+    },
+    {
+      "variantId": "e3c567da-ab72-4007-abb6-95bee1849df4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 583
+    },
+    {
+      "variantId": "62652337-8ef0-4239-b6f2-5ae0ec64b20d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 584
+    },
+    {
+      "variantId": "abd93b80-27c5-45a2-8044-045b9c3869fe",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 585
+    },
+    {
+      "variantId": "0cc71c71-e608-4b57-b3d5-b01300dbc844",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 586
+    },
+    {
+      "variantId": "037aa934-93bc-4dc3-a45b-11720be3a5b6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 587
+    },
+    {
+      "variantId": "170eca69-8048-4227-82e0-07b54c71c109",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 588
+    },
+    {
+      "variantId": "3dfe4576-13da-4ce5-9242-e937f8729659",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 589
+    },
+    {
+      "variantId": "f528d2a0-2195-4eb2-b6ee-85d053ab9151",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 590
+    },
+    {
+      "variantId": "07f0894c-1784-435c-8d79-65e1b5a4e825",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 591
+    },
+    {
+      "variantId": "a47d1372-18ab-4965-98b0-90989390b208",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 592
+    },
+    {
+      "variantId": "cbf1b41e-5264-4096-b265-f258a407aeca",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 593
+    },
+    {
+      "variantId": "2b9ccc5c-9548-4181-ad35-1ae06760edea",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 594
+    },
+    {
+      "variantId": "a9ec34a6-a297-4caa-a823-e4b8fd2491f9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 595
+    },
+    {
+      "variantId": "137d2634-6ea9-40ff-a72c-1bbd3fe4b03f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 596
+    },
+    {
+      "variantId": "592428d2-9db3-48c0-94f4-7923e5e95e9b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 597
+    },
+    {
+      "variantId": "e7470372-f6c2-447c-ba02-afc48af78195",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 598
+    },
+    {
+      "variantId": "31ced33a-8c1e-477c-a308-733f08f29b12",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 599
+    },
+    {
+      "variantId": "6a763a6c-77cb-4bbf-b13e-b1efceced4ae",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 600
+    },
+    {
+      "variantId": "3b333b7a-bcc8-4aef-8afc-e108def54821",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 601
+    },
+    {
+      "variantId": "f0ed6906-9d9e-4ede-a3bd-be7fff39bb9d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 602
+    },
+    {
+      "variantId": "f3f6b19e-e2fa-460a-b092-b1e2fd8dfa96",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 603
+    },
+    {
+      "variantId": "52b71ab1-4eb4-4b11-a211-c562bc4f6b45",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 604
+    },
+    {
+      "variantId": "07f672f3-67ea-45e1-a575-8eb0f67e6d20",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 605
+    },
+    {
+      "variantId": "04039781-d19c-470c-b082-9c11fa386628",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 606
+    },
+    {
+      "variantId": "b1ef4fb4-eb10-4bfc-85af-fd07cf32406f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 607
+    },
+    {
+      "variantId": "7622da98-9512-4a8f-970d-12ad263f426d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 608
+    },
+    {
+      "variantId": "fbac5f1c-aa21-40bb-adc1-cbf35e783a25",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 609
+    },
+    {
+      "variantId": "3d05c61c-88ac-4672-af81-c03be5fbd11f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 610
+    },
+    {
+      "variantId": "ef29be58-a085-4c78-81ef-a00ab8a57ffd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 611
+    },
+    {
+      "variantId": "af34ceae-2b76-4d4d-bef5-ae9cd4cbd1c6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 612
+    },
+    {
+      "variantId": "f43b50f1-671e-4bd0-ad91-486602bfbfc0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 613
+    },
+    {
+      "variantId": "417dc78f-9cb7-474b-aa20-3957819a58fb",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 614
+    },
+    {
+      "variantId": "519cc362-666c-45d8-a11a-dd16a7f4186b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 615
+    },
+    {
+      "variantId": "7c94c2b8-4dfd-48ca-95ef-13693287fe5f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 616
+    },
+    {
+      "variantId": "39d9a394-6ca5-4825-95a1-2fc366a42d58",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 617
+    },
+    {
+      "variantId": "b7ae8057-03f0-4a60-b000-e097bfa566d5",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 618
+    },
+    {
+      "variantId": "850f0afb-768a-48e4-aacb-3fe6fb1c103d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 619
+    },
+    {
+      "variantId": "bd1b1f5c-526b-4553-bb1f-c9f4c4d952ee",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 620
+    },
+    {
+      "variantId": "ab76c5b0-952a-40a3-ab41-a75620366241",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 621
+    },
+    {
+      "variantId": "ee53d880-d183-4684-85e0-37a2a755d946",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 622
+    },
+    {
+      "variantId": "a425571c-5360-49e4-9543-9ed5b24af0cf",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 623
+    },
+    {
+      "variantId": "7cd14d0f-0885-4f7c-ba52-2db0089abb83",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 624
+    },
+    {
+      "variantId": "dc533a47-1c75-4696-bf57-4e1491c24362",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 625
+    },
+    {
+      "variantId": "3b9ea0ad-456b-4ad2-944f-e15fc7424d57",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 626
+    },
+    {
+      "variantId": "b2d905d5-11b5-4ff4-9518-0bc0c201e379",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 627
+    },
+    {
+      "variantId": "dfbfe432-4cb5-45ae-971d-bc27289b6bb2",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 628
+    },
+    {
+      "variantId": "97814fcf-ba90-465a-a354-5abb8d411a51",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 629
+    },
+    {
+      "variantId": "97e5df4a-cc16-40ba-adfe-7b14283892ee",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 630
+    },
+    {
+      "variantId": "bba0b99e-2489-4b78-b9ef-8d44e78433eb",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 631
+    },
+    {
+      "variantId": "00a09296-62f7-4a61-9626-2e653501baed",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 632
+    },
+    {
+      "variantId": "625911a0-b7b0-47e9-abef-eecfa91d4667",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 633
+    },
+    {
+      "variantId": "e02b4bbf-e376-4431-9966-afbd1111530b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 634
+    },
+    {
+      "variantId": "5557ac32-bfaa-4f44-84c7-28641560cd8c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 635
+    },
+    {
+      "variantId": "83378f81-54d4-40d3-905e-2be3f088a37e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 636
+    },
+    {
+      "variantId": "13b4eff8-7f60-4325-a073-5b7662599e17",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 637
+    },
+    {
+      "variantId": "a221fd84-363b-44bf-a261-11dd8a34ef93",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 638
+    },
+    {
+      "variantId": "000064fc-bc72-4598-ae94-9b18df06f32f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 639
+    },
+    {
+      "variantId": "d20264f8-3dd5-477b-b5ad-8c5b1f82055c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 640
+    },
+    {
+      "variantId": "17277f55-55a6-4faf-8a26-5aed0bc33cf3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 641
+    },
+    {
+      "variantId": "1a65a7a6-3973-453b-ad49-ed987b31443a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 642
+    },
+    {
+      "variantId": "87d3fcb2-740e-4122-a86a-3e44e62f40d7",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 643
+    },
+    {
+      "variantId": "4c2461fd-36e1-41d2-9206-2065f0872eca",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 644
+    },
+    {
+      "variantId": "d6e67f06-0d13-470c-bae5-b5a7b23d835c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 645
+    },
+    {
+      "variantId": "57a39d0b-348d-4b88-84f5-04a6110e2986",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 646
+    },
+    {
+      "variantId": "34bd25ca-4cf5-4639-8513-b75ca0efc4cf",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 647
+    },
+    {
+      "variantId": "aaf31807-8298-4fd1-9dc4-dbae1924c5f1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 648
+    },
+    {
+      "variantId": "d4141585-62a4-4690-a9b4-618c89b5de65",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 649
+    },
+    {
+      "variantId": "ceaddb12-051d-4c58-9c82-78ad1bf8ddb0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 650
+    },
+    {
+      "variantId": "65691978-9a7f-43da-9535-321975a449ad",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 651
+    },
+    {
+      "variantId": "878778bb-0b44-49e9-803f-6e32474c69c4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 652
+    },
+    {
+      "variantId": "5f6647bb-a950-48d1-87fc-c2856bce1a80",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 653
+    },
+    {
+      "variantId": "3b60f6e9-c904-424f-bd90-d5930d0b1963",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 654
+    },
+    {
+      "variantId": "32f1113b-18e7-4420-ac9d-5bf100b25add",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 655
+    },
+    {
+      "variantId": "8b91f869-fe68-4e96-96c5-1ddcb8858da1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 656
+    },
+    {
+      "variantId": "236c7586-deb4-4b19-8016-af8b01a21041",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 657
+    },
+    {
+      "variantId": "c31bda89-d682-489d-9621-7ee73ee1ead6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 658
+    },
+    {
+      "variantId": "f47e9926-81dc-4039-86db-def3671de5cf",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 659
+    },
+    {
+      "variantId": "63fee998-f8a9-4404-b457-b04327a0715e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 660
+    },
+    {
+      "variantId": "af12e56a-d105-4f29-a483-3180beab39a0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 661
+    },
+    {
+      "variantId": "7a071621-fb03-483d-bf7b-baa22f6a4bbd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 662
+    },
+    {
+      "variantId": "f9c6e85b-ed40-4efb-98e5-ec359ec7134b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 663
+    },
+    {
+      "variantId": "5d313dc8-bb3f-41c7-a54f-bad1f58281c3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 664
+    },
+    {
+      "variantId": "4c039dd0-5cbb-4878-b3b6-916fc0b5471d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 665
+    },
+    {
+      "variantId": "5b36b190-3ae7-4589-9392-0f3c38e8cda7",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 666
+    },
+    {
+      "variantId": "f13f192e-09e7-4c14-baa7-e87f0f2fb0cc",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 667
+    },
+    {
+      "variantId": "615d5111-132c-426f-bcc0-91c015e31f83",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 668
+    },
+    {
+      "variantId": "97916c7d-4144-4b84-af68-2f924dac3119",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 669
+    },
+    {
+      "variantId": "0f1f3a73-c98c-425b-95d1-3ae7ee78ba98",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 670
+    },
+    {
+      "variantId": "721cfb1a-ebf1-4051-bdd1-89f10ceb0666",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 671
+    },
+    {
+      "variantId": "ff810e53-b8e5-4e00-9d08-3d3655f27a0f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 672
+    },
+    {
+      "variantId": "762db05d-4056-4fa5-a293-89f99a7093b5",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 673
+    },
+    {
+      "variantId": "7d53225b-778c-4794-8a20-f68165076954",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 674
+    },
+    {
+      "variantId": "09db1653-0f85-4c98-8244-9227a4090bfb",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 675
+    },
+    {
+      "variantId": "3f1c511e-9068-4113-acf9-06357e7f553f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 676
+    },
+    {
+      "variantId": "5b075c83-267e-4e7c-a197-10c50a76f987",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 677
+    },
+    {
+      "variantId": "ba23ceb5-12cc-4f08-bb6b-baab716f9c9a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 678
+    },
+    {
+      "variantId": "76a00340-e06b-4c08-84ab-76a6f52ffa3d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 679
+    },
+    {
+      "variantId": "01ebbcb9-9715-4afa-9b27-be6783ce809f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 680
+    },
+    {
+      "variantId": "a1c6e123-c2dc-4484-8b18-f502b974121e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 681
+    },
+    {
+      "variantId": "92da282d-c6df-444b-976b-bc087aba71d9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 682
+    },
+    {
+      "variantId": "bb4da402-3a93-4bcb-a54c-9160e195e269",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 683
+    },
+    {
+      "variantId": "7c801956-5c69-4a4b-92b7-e1618c366d75",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 684
+    },
+    {
+      "variantId": "f3b16c5c-f247-4f97-a1e2-3b168b9af32e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 685
+    },
+    {
+      "variantId": "c6717c30-b857-4e1a-bfff-078720324c8b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 686
+    },
+    {
+      "variantId": "9781faf3-5394-4063-82b7-979b0bf5b3ec",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 687
+    },
+    {
+      "variantId": "d8d8708b-7d7b-404e-8c16-489b8f9de5f0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 688
+    },
+    {
+      "variantId": "40b44842-1adf-4e61-9178-2c147fd9041c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 689
+    },
+    {
+      "variantId": "5647cbc6-ec3f-470b-a1bd-749df0259b92",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 690
+    },
+    {
+      "variantId": "6239417e-08eb-49c8-a8fa-a7b04414a469",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 691
+    },
+    {
+      "variantId": "3584e6e8-93cb-4e50-a410-4af4317432fd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 692
+    },
+    {
+      "variantId": "184a596a-7e7f-4b87-aa18-3d7261c288bb",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 693
+    },
+    {
+      "variantId": "c31c5cf0-8c29-46c3-85b0-19503537d489",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 694
+    },
+    {
+      "variantId": "b3818fd5-9dff-4518-a0bb-33f60891b5b0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 695
+    },
+    {
+      "variantId": "fc1bacb7-4453-48a5-ba8a-55c9d966378d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 696
+    },
+    {
+      "variantId": "8867d229-47c2-4ec0-89fa-d55e4babd730",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 697
+    },
+    {
+      "variantId": "1018a709-b37d-4936-9da1-8f730113ab66",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 698
+    },
+    {
+      "variantId": "b1533097-d719-422c-99d7-683bb822a972",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 699
+    },
+    {
+      "variantId": "69be4b9c-01bb-4239-9e9a-bec919e6cfe4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 700
+    },
+    {
+      "variantId": "f31f3fe0-1546-43b1-8ca7-5383ff55eef0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 708
+    },
+    {
+      "variantId": "81c23f8e-98c1-4373-9b8e-ed281c3a821f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 718
+    },
+    {
+      "variantId": "1bc0fc4b-a836-4a7f-a59e-db10e134ba7e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 728
+    },
+    {
+      "variantId": "893c1a04-f787-44f9-8a15-95c9984ad03a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 738
+    },
+    {
+      "variantId": "594caa7e-3535-420c-8d34-172c579463f9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 748
+    },
+    {
+      "variantId": "1cdd7f9e-703b-4ebc-a6c2-2b905a2db602",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 758
+    },
+    {
+      "variantId": "8a1315a7-047f-48dc-9e40-c9e845301266",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 768
+    },
+    {
+      "variantId": "359c8c26-f66c-41fb-bd55-14a24561cfb1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 778
+    },
+    {
+      "variantId": "9707be94-40c3-4843-9a18-48de1f664014",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 788
+    },
+    {
+      "variantId": "be6f494b-df0c-42bd-bb98-cbb418e1cc9a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 798
+    },
+    {
+      "variantId": "824215ae-abe6-4c2a-9824-449954e13be5",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 808
+    },
+    {
+      "variantId": "9cff3770-0bc1-4261-b4f3-fe3175cf948a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 818
+    },
+    {
+      "variantId": "3ac836af-ca3c-42e6-a8cd-7a594ea09e07",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 828
+    },
+    {
+      "variantId": "9efe105c-13a2-4aed-98fd-a6e88ac3073b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 838
+    },
+    {
+      "variantId": "8625e329-3abb-43a4-9d88-518e2a7b4cf7",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 848
+    },
+    {
+      "variantId": "1226f147-f78e-4316-8a78-0ef2d8dbcb4b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 858
+    },
+    {
+      "variantId": "28db09ee-2b65-49d5-9c2c-1b52bc12d06b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 868
+    },
+    {
+      "variantId": "7a64dfdf-575c-418a-8d7a-b2ab9d391ced",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 878
+    },
+    {
+      "variantId": "caa1e694-dc41-4a0f-9c4c-05876b1ffa42",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 888
+    },
+    {
+      "variantId": "2729fb3c-9b98-4e4e-a43d-e9098b455df0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 898
+    },
+    {
+      "variantId": "97afb216-e2c2-41a5-ba68-048b4ff500c3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 908
+    },
+    {
+      "variantId": "1e0ae89e-831f-4f5f-8f60-6650e65f87ad",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 918
+    },
+    {
+      "variantId": "7cd64928-1ab5-4fb1-8638-0556b4f7e05d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 928
+    },
+    {
+      "variantId": "2dc538e0-838a-4dcb-9ae3-7e2681828294",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 938
+    },
+    {
+      "variantId": "39c884d6-6878-4576-b797-ed3b3f993982",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 948
+    },
+    {
+      "variantId": "5813c9c7-6fbe-447d-b7c7-ce8ae7d84616",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 958
+    },
+    {
+      "variantId": "83723b05-e4e3-4ca0-9cb0-adce6796fe1a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 968
+    },
+    {
+      "variantId": "ec870dc7-41a4-4364-8e3a-b6554e884e4b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 978
+    },
+    {
+      "variantId": "e695ec8e-fc30-4e6d-a615-7de787f3bebc",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 988
+    },
+    {
+      "variantId": "738a0c0e-631d-4df1-a25a-0f4dbf2cc26c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 998
+    },
+    {
+      "variantId": "4ded3f83-cd84-4238-a179-646f8c874004",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1008
+    },
+    {
+      "variantId": "6e90123b-382c-4fba-b9a4-fbc8f1a28f24",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1018
+    },
+    {
+      "variantId": "366f963a-80f1-463c-9711-efcc078ac3a1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1028
+    },
+    {
+      "variantId": "c95e31b6-dffc-4e19-a83c-228da1c97c65",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1038
+    },
+    {
+      "variantId": "7412d3ea-e5f0-4f60-a6a7-d129aed1393c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1048
+    },
+    {
+      "variantId": "6ac540d3-dfcc-4d88-852d-8fe0f3da27e1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1058
+    },
+    {
+      "variantId": "447510eb-73ab-476a-97a8-7a3d0a326244",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1068
+    },
+    {
+      "variantId": "0457a465-9fbe-448d-badb-b8c6630bc6c3",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1078
+    },
+    {
+      "variantId": "1f9bd1b7-29b7-4a16-9af0-e81f366a4ff5",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1088
+    },
+    {
+      "variantId": "6d0799ec-149a-4c68-abc1-aa473ea9b3de",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1098
+    },
+    {
+      "variantId": "99a93d38-5558-45b6-a5b0-66f86c4f63d8",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1108
+    },
+    {
+      "variantId": "7f2a4bab-2545-419d-a8d2-4bebbb240dab",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1118
+    },
+    {
+      "variantId": "32726b89-7b6e-4cf4-b931-2571119e2981",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1128
+    },
+    {
+      "variantId": "94417dbc-11d2-465d-81d1-c47241012740",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1138
+    },
+    {
+      "variantId": "fa3f6c8a-b17c-4275-ae20-b99c11fac79b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1148
+    },
+    {
+      "variantId": "1f95a09f-b239-48b2-b9ad-4969e510df0b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1158
+    },
+    {
+      "variantId": "e9b830f8-a59e-4281-99e7-6940de1f6827",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1168
+    },
+    {
+      "variantId": "e1f64a88-ab44-412e-b926-58d0516ed71a",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1178
+    },
+    {
+      "variantId": "48e461d8-fde7-498e-8c95-1d2adebab963",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1188
+    },
+    {
+      "variantId": "0031958b-a968-4d19-8c5d-a56702d68acd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1198
+    },
+    {
+      "variantId": "acea8f4b-43ee-41dc-bc24-9635e9612f0d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1208
+    },
+    {
+      "variantId": "40fe047d-1d25-419d-a438-72c7ffe024b1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1218
+    },
+    {
+      "variantId": "941697cc-5092-411c-ada7-83b76af0dd3e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1228
+    },
+    {
+      "variantId": "9f016ea0-a444-4f1d-a544-1a56b0e767c1",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1238
+    },
+    {
+      "variantId": "41f6e652-e98e-411a-bdb3-a337c4923534",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1248
+    },
+    {
+      "variantId": "43a00c1a-e1e4-4375-bae0-08a370d2d587",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1258
+    },
+    {
+      "variantId": "1dada94e-b5e4-45e2-9aa1-3351a7a77d33",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1268
+    },
+    {
+      "variantId": "81923e10-9c41-4293-8c04-56d717762649",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1278
+    },
+    {
+      "variantId": "336e5e6c-28c2-4042-867a-955f8819dff9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1288
+    },
+    {
+      "variantId": "3d3743d3-30df-45a0-b4ff-9bb5a3027bbc",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1298
+    },
+    {
+      "variantId": "7673d4a6-0c7f-4453-8045-108b947f1eb5",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1308
+    },
+    {
+      "variantId": "bc1e3213-a408-49ad-b3ba-5eb8b456dcd6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1318
+    },
+    {
+      "variantId": "33cd0ddb-9ad8-404c-b47b-3711a15d8a2d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1328
+    },
+    {
+      "variantId": "e2de7c27-cf04-49d6-971b-4e70790ad44b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1338
+    },
+    {
+      "variantId": "474c4f37-42f8-4ea4-8c33-932387b8ab5e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1348
+    },
+    {
+      "variantId": "b39aaea0-1719-4160-9eb7-43d304ca0dc9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1358
+    },
+    {
+      "variantId": "40ca885e-3ed6-471b-bcca-281c5b496e43",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1368
+    },
+    {
+      "variantId": "ff2f5ab8-9f32-4d8f-a85a-1a0fc668fe32",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1378
+    },
+    {
+      "variantId": "9cb32825-75db-483e-bb2e-7994a155acd2",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1388
+    },
+    {
+      "variantId": "046d1520-feb1-4e10-b62f-57f3247db1b0",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1398
+    },
+    {
+      "variantId": "92c4e6f4-4f6c-4824-83d4-9649f32ac756",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1408
+    },
+    {
+      "variantId": "d80f8823-9326-42a6-989f-7335685d203c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1418
+    },
+    {
+      "variantId": "da171106-f0a1-4c9c-85d6-fb9eabca2e4b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1428
+    },
+    {
+      "variantId": "0fb4b3b3-3401-4176-982c-95d330779664",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1438
+    },
+    {
+      "variantId": "3933b722-f50a-49d2-b025-816d157660fd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1448
+    },
+    {
+      "variantId": "f1c80695-ab20-4a9a-9ac0-edb3084e2f3d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1458
+    },
+    {
+      "variantId": "7dc5f8df-00e7-4b8d-8afb-66818da16dcd",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1468
+    },
+    {
+      "variantId": "1341aa0c-9ae6-4264-b1e3-b89d03f72051",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1478
+    },
+    {
+      "variantId": "e3f38c3b-f92e-4fab-ad32-dabab9bc8bba",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1488
+    },
+    {
+      "variantId": "3807639a-e157-41b2-9ad9-48be159aece9",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1498
+    },
+    {
+      "variantId": "7a1bb4aa-e47a-45e5-a64d-e4e63d50df28",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1508
+    },
+    {
+      "variantId": "aae0ad30-2aec-4fd6-8683-f487d8ce141b",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1518
+    },
+    {
+      "variantId": "d9fdc0e0-f540-4c21-a268-4c5e1fd90d92",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1528
+    },
+    {
+      "variantId": "ba30fcc3-44e0-4cdd-98c7-b9caebe42dbc",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1538
+    },
+    {
+      "variantId": "15270410-4fe8-4cd8-a606-6c9d0deabc96",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1548
+    },
+    {
+      "variantId": "85081185-5644-44bb-9c02-02db30c077e4",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1558
+    },
+    {
+      "variantId": "3e8d654c-f1c4-4329-a08a-544bd2b25568",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1568
+    },
+    {
+      "variantId": "46f4476d-6510-427b-ab78-a5e6cdbeef3d",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1578
+    },
+    {
+      "variantId": "644ed1fb-227c-4a36-a9ea-71c9eca5646f",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1588
+    },
+    {
+      "variantId": "23edc711-ad7b-4fea-802f-6c693669f612",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1598
+    },
+    {
+      "variantId": "3b4ef5a0-ef4f-40da-9620-16fb92c8e707",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1608
+    },
+    {
+      "variantId": "85d5d85d-bbfe-4fb7-ba3a-08c75db92a76",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1618
+    },
+    {
+      "variantId": "1376a445-629b-4bae-b6fc-383f871b1423",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1628
+    },
+    {
+      "variantId": "1ccbc27f-7002-4c93-93bf-eb6ad08f6994",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1638
+    },
+    {
+      "variantId": "2e96ebe9-9ed1-48bb-b625-e31c67f3836c",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1648
+    },
+    {
+      "variantId": "ddb33bbc-6b2c-441e-bd77-89b986852caf",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1658
+    },
+    {
+      "variantId": "13a30a55-6397-4f8f-b038-6deeb5055f69",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1668
+    },
+    {
+      "variantId": "6f391735-d6bf-4dbe-a4db-868f2f91b8b6",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1678
+    },
+    {
+      "variantId": "02bc4c66-09db-4b51-8856-05222464954e",
+      "productId": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "cents": 1688
+    }
+  ],
+  "shopId": 293714,
+  "themeId": "ebb7fba0-c409-4134-aa0e-abaaa84fd778",
+  "themeFamily": "nova",
+  "storageNamespace": "shipping-protection:293714",
+  "extensionId": "eebb0de7-c86d-4770-bd2f-2bce693c5e28",
+  "version": "1.0",
+  "asset": "newgg-cart-protection.js",
+  "products": [
+    {
+      "id": "4a5e89bc-ff04-47da-9475-21128fc4d7ab",
+      "handle": "shipping-protection-low",
+      "spu": "SHIPPING-PROTECTION",
+      "band": "low"
+    },
+    {
+      "id": "20f86f8a-47c9-401c-b40a-e14e11c03f7f",
+      "handle": "shipping-protection-high",
+      "spu": "SHIPPING-PROTECTION-HIGH",
+      "band": "high"
+    }
+  ],
+  "policyBasis": "shipment",
+  "retiredProducts": [],
+  "assetVersion": "797dd5f7ca100b29"
+}
