@@ -3015,7 +3015,7 @@
   "themeFamily": "nova",
   "storageNamespace": "shipping-protection:2464475",
   "extensionId": "ffc16b6a-cc28-4069-991d-102e1df71152",
-  "version": "1.0",
+  "version": "1.1",
   "asset": "drakvex-cart-protection.js",
   "freeShippingTemplateAssets": [
     {
@@ -3043,5 +3043,5 @@
   ],
   "policyBasis": "shipment",
   "retiredProducts": [],
-  "assetVersion": "9c0355d6a9c96cee"
+  "assetVersion": "33507df1dc96db32"
 }

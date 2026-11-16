@@ -3015,7 +3015,7 @@
   "themeFamily": "hero",
   "storageNamespace": "shipping-protection:53889",
   "extensionId": "65a92d9c-6eb3-4b6f-870f-91fe63b16734",
-  "version": "1.0",
+  "version": "1.1",
   "asset": "sheraer-cart-protection.js",
   "products": [
     {
@@ -3033,5 +3033,5 @@
   ],
   "policyBasis": "shipment",
   "retiredProducts": [],
-  "assetVersion": "a0adb16059989107"
+  "assetVersion": "100c8deee3306b8f"
 }
