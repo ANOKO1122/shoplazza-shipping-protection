@@ -51,7 +51,9 @@ node scripts/verify-install.mjs "$STORE"
 
 注意：新建或上架保障商品可能触发智能专辑重新收录，需在上架后再次核对专辑归属及折扣范围。折扣接口不允许同时传入 `product_ids` 和 `collection_ids`；已有“排除商品专辑”的活动应把保障商品加入该排除专辑，保留原排除范围。
 
-专辑更新接口省略 `sort_order` 时可能将原排序改成 `manual`，而 `real_sales-desc`、`published_at-desc` 等后台排序值可能无法通过该接口写回。不要用普通专辑更新接口试探性移除智能专辑商品。调整智能筛选时，先取得并备份完整原规则，再使用专门的智能规则接口追加排除条件，保留原规则分组和排序；大专辑使用异步接口，并以实际商品归属核对结果。
+先区分商品级与订单级优惠码。订单级优惠可能拒绝 `selection: "exclude"`，不要为此擅自改变优惠类型；组件加入的保障行已携带 `_shoplazza_exclude_calculation: true`。需在结账页实际应用优惠码，确认普通商品正常优惠、保障行没有折扣，并保留验证记录。
+
+专辑更新接口省略 `sort_order` 时可能将原排序改成 `manual`，而 `real_sales-desc`、`published_at-desc` 等后台排序值可能无法通过该接口写回。不要用普通专辑更新接口试探性移除智能专辑商品。调整智能筛选时，可通过 `products collections list --params '{"ids":["专辑ID"]}'` 读取完整 `match_rules`（单个 `get` 接口可能省略此字段），先备份原规则，再使用专门的智能规则接口追加排除条件，保留原规则分组和排序；大专辑使用异步接口，并以实际商品归属核对结果。
 
 ## Learn more 弹窗回归
 
