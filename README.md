@@ -49,6 +49,10 @@ node scripts/verify-install.mjs "$STORE"
 3. 在售后系统注册该店铺的保障服务及两件商品 ID，并配置订单同步、审核和通知。此安装包只负责购物车与结账组件，不会自动完成售后系统接入。
 4. 用桌面与手机分别检查加购、侧边抽屉、完整购物车和结账页；确认保障商品自动加入、取消后保持关闭、费用正确、脚本公开地址可加载。再运行一次 `node scripts/verify-install.mjs "$STORE"`。
 
+注意：新建或上架保障商品可能触发智能专辑重新收录，需在上架后再次核对专辑归属及折扣范围。折扣接口不允许同时传入 `product_ids` 和 `collection_ids`；已有“排除商品专辑”的活动应把保障商品加入该排除专辑，保留原排除范围。
+
+专辑更新接口省略 `sort_order` 时可能将原排序改成 `manual`，而 `real_sales-desc`、`published_at-desc` 等后台排序值可能无法通过该接口写回。不要用普通专辑更新接口试探性移除智能专辑商品。调整智能筛选时，先取得并备份完整原规则，再使用专门的智能规则接口追加排除条件，保留原规则分组和排序；大专辑使用异步接口，并以实际商品归属核对结果。
+
 ## Learn more 弹窗回归
 
 `npm run test:browser` 使用 Playwright Chromium 验证桌面和手机弹窗，包括价格、焦点、背景关闭、启用及保持选择。首次运行可用 `npx playwright-core install chromium` 安装浏览器；也可通过 `CHROMIUM_PATH` 指向已有 Chromium 可执行文件。测试默认拦截横幅图片请求，离线也能运行；设置 `PROTECTION_HERO_PATH` 可在截图中使用实际横幅。
