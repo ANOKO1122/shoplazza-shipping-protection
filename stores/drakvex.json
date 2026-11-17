@@ -4,7 +4,9 @@
   "hostnames": [
     "drakvex.myshoplaza.com",
     "www.canyonsale.com",
-    "canyonsale.com"
+    "canyonsale.com",
+    "www.canyonsale.top",
+    "canyonsale.top"
   ],
   "conflictingProductIds": [],
   "productId": "86262696-59d6-43b0-9d4a-dedb5e967237",
@@ -3015,7 +3017,7 @@
   "themeFamily": "nova",
   "storageNamespace": "shipping-protection:2464475",
   "extensionId": "ffc16b6a-cc28-4069-991d-102e1df71152",
-  "version": "1.1",
+  "version": "1.2",
   "asset": "drakvex-cart-protection.js",
   "freeShippingTemplateAssets": [
     {
@@ -3043,5 +3045,5 @@
   ],
   "policyBasis": "shipment",
   "retiredProducts": [],
-  "assetVersion": "33507df1dc96db32"
+  "assetVersion": "ef119c2b177dcbb7"
 }
