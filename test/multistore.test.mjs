@@ -19,9 +19,19 @@ test('one high product fills 300 price slots with one-cent then ten-cent steps',
  assert.equal(quote([{linePrice:'1000.00'}],tiers,'USD').cents,1688);
  assert.equal(quote([{variantId:'retired',linePrice:'7.20'},{linePrice:'238.67'}],[...tiers,{variantId:'retired',productId:'mid',cents:720,active:false}],'USD').cents,718);
 });
-test('store manifest cannot run on a foreign hostname',()=>{
+test('enabled protection keeps running after a custom domain change',()=>{
  const config={store:'a.myshoplaza.com',hostnames:['a.myshoplaza.com','www.a.com'],enabled:true};
- assert(storeAllowed(config,'www.a.com'));assert(!storeAllowed(config,'b.myshoplaza.com'));assert(!storeAllowed({...config,enabled:false},'www.a.com'));
+ assert.equal(storeAllowed(config,'www.a.com'),true);
+ assert.equal(storeAllowed(config,'www.new-domain.com'),true);
+ assert.equal(storeAllowed({enabled:true},'www.new-domain.com'),true);
+ assert.equal(storeAllowed({enabled:true}),true);
+});
+test('protection requires explicit enablement regardless of domain',()=>{
+ for(const enabled of [false,undefined,null,'true',1]){
+  const config={store:'a.myshoplaza.com',hostnames:['www.a.com'],enabled};
+  assert.equal(storeAllowed(config,'www.a.com'),false);
+  assert.equal(storeAllowed(config,'www.new-domain.com'),false);
+ }
 });
 test('high tier cart mutation uses its own product ID',async()=>{
  const bodies=[];const cart={identity_cart_id:'cart',currency:'USD',line_items:[]};

@@ -19,7 +19,7 @@ async function makeBuild(enabled=config.enabled){
  for(const entry of ['storefront','extensions','branding.mjs','catalog.mjs','package.json'])fs.cpSync(path.join(app,entry),path.join(stage,entry),{recursive:true});
  if(!fs.existsSync(path.join(stage,'node_modules')))fs.symlinkSync(path.join(app,'node_modules'),path.join(stage,'node_modules'),'dir');
  // JSONB reorders object keys; keep the published tier representation stable.
- const publicConfig={store:config.store,hostnames:config.hostnames,enabled,storageNamespace:config.storageNamespace,productId:config.productId,tiers:config.tiers.map(({variantId,productId,cents,active})=>({variantId,productId,cents,...(active===false?{active:false}:{})})),conflictingProductIds:config.conflictingProductIds,themeFamily:config.themeFamily,policyBasis:config.policyBasis};
+ const publicConfig={store:config.store,enabled,storageNamespace:config.storageNamespace,productId:config.productId,tiers:config.tiers.map(({variantId,productId,cents,active})=>({variantId,productId,cents,...(active===false?{active:false}:{})})),conflictingProductIds:config.conflictingProductIds,themeFamily:config.themeFamily,policyBasis:config.policyBasis};
  fs.writeFileSync(path.join(stage,'extensions/amao04-protection/src/config.js'),'export const config='+JSON.stringify(publicConfig)+';\n');
  fs.writeFileSync(path.join(stage,'extensions/amao04-protection/extension.json'),JSON.stringify({deleteTarget:[],extensionDescription:'Optional merchant shipping protection',extensionId:config.extensionId,extensionName:name+'-shipping-protection',placeholder:{},templateName:'checkout',themeName:'',version:config.version},null,2));
  // The installer may run inside another application's directory and tsconfig.

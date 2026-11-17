@@ -15,7 +15,7 @@ extend({extensionPoint:'Checkout::Reductions::RenderAfter',component:`
 
 let attempts=0;
 async function mount(){
- if(!storeAllowed(config,location.hostname)||!config.tiers.length)return;
+ if(!storeAllowed(config)||!config.tiers.length)return;
  const api=window.CheckoutAPI,roots=[...document.querySelectorAll('#amao-protection')];
  if(!api||!roots.length){if(++attempts<50)setTimeout(mount,200);return;}
  const order=api.store.getOrderInfo(),orderId=order.id||order.orderId;

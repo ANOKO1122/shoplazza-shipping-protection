@@ -5,7 +5,7 @@ import {createController} from '../extensions/amao04-protection/src/protection.m
 import {createCartAdapter,createLinkedStorage} from './cart.mjs';
 import {infoButtonMarkup,mountServiceDetails} from './service-details.mjs';
 
-if(storeAllowed(config,location.hostname)&&!window.__amaoProtectionCart&&!location.pathname.includes('/checkout')){
+if(storeAllowed(config)&&!window.__amaoProtectionCart&&!location.pathname.includes('/checkout')){
  window.__amaoProtectionCart=true;
  const root=(window.SHOPLAZZA?.routes?.root||'').replace(/\/$/,'');
  const request=async(path,method='GET',body)=>{

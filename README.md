@@ -13,7 +13,9 @@ npm test
 
 ## 2. 建立店铺配置
 
-在 `stores/` 建立 `<店铺简称>.json`。可参考现有配置的字段结构，但必须换成目标店铺的真实 `store`、`shopId`、已发布的 `themeId`、顾客访问域名 `hostnames`、独立的 `storageNamespace` 和购物车脚本文件名 `asset`。确认主题购物车、侧边抽屉和结账页已适配；不能只根据主题名称套用 `themeFamily`。
+在 `stores/` 建立 `<店铺简称>.json`。可参考现有配置的字段结构，但必须换成目标店铺的真实 `store`、`shopId`、已发布的 `themeId`、独立的 `storageNamespace` 和购物车脚本文件名 `asset`。确认主题购物车、侧边抽屉和结账页已适配；不能只根据主题名称套用 `themeFamily`。
+
+`hostnames` 字段保留以兼容后台配置校验，需包含该店的 `store`。新构建的购物车和结账组件不再使用域名名单决定是否运行；更换独立域名无需同步该字段。安装器仍通过 API 校验 `shopId`，前端保留 `enabled` 开关及每店的商品、变体配置。此行为在使用新版统一代码构建并发布后生效，已发布的旧脚本不会随源码修改自动更新。
 
 新店配置先设置 `products: []`、`tiers: []`、`productId: ""`、`extensionId: ""`、`retiredProducts: []`、`enabled: false`。按目标店铺确认 `conflictingProductIds`；若原有同类组件仍在购物车或结账页运行，先关闭它。配置文件包含店铺和商品 ID，仓库推送到 GitHub 时应保持私有。
 
