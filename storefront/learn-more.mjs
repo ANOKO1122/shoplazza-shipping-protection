@@ -46,7 +46,14 @@ export function mountLearnMore(root, details, rules) {
         <div class="step">${icon('support')}<div><strong>Help along the way</strong><p>Follow your request online or contact our support team.</p></div></div>
       </div>
       <p class="note">With sufficient evidence and an approved request, you may receive a full or partial refund for affected items.</p>
-      <details class="rules"><summary>Service conditions & request periods</summary>
+      <p class="note"><strong>Protection fee:</strong> Once your order has been processed or shipped, the Shipping Protection fee is non-refundable, even if you return an item or receive a refund for it.</p>
+      <details class="rules"><summary>Coverage exclusions &amp; request periods</summary>
+        <strong>What’s excluded</strong>
+        <ul>
+          <li>Items that do not fit, returns because you changed your mind, and return shipping fees.</li>
+          <li>Packages lost because the shipping address you provided was incorrect.</li>
+        </ul>
+        <strong>When to submit a request</strong>
         <ul>${details.issues.filter(issue=>rules[issue.key]).map(issue=>`<li data-sp-service-window><strong>${issue.title}:</strong> ${rules[issue.key]}</li>`).join('')}</ul>
         <p>${details.completionNote}</p><p>${details.footer}</p>
       </details>

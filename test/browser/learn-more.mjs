@@ -28,6 +28,11 @@ for(const width of [1440,390,320]){
   await dialog.locator('img').evaluate(img=>img.decode());
   assert.ok((await dialog.locator('img').boundingBox()).height < 250, 'hero must stay a compact banner');
   assert.equal(await dialog.evaluate(el=>el.scrollWidth>el.clientWidth),false,'no horizontal overflow in dialog');
+  assert.equal(await dialog.getByText(/the Shipping Protection fee is non-refundable/).isVisible(),true);
+  await dialog.locator('summary').click();
+  assert.equal(await dialog.getByText(/return shipping fees/).isVisible(),true);
+  assert.equal(await dialog.getByText(/shipping address you provided was incorrect/).isVisible(),true);
+  await dialog.locator('summary').click();
   await page.screenshot({path:`/tmp/protection-learn-more-${width}.png`});
   await dialog.getByRole('button',{name:'Continue without protection',exact:true}).click();
   assert.equal(await page.locator('#widget input').isChecked(),false);assert.equal(await page.evaluate(()=>window.changes),0);
